@@ -73,7 +73,7 @@ export const nationalAchievements: Achievement[] = [
     position: "1st & 3rd — Roborace",
     description:
       "Swept the roborace podium with two entries, taking both first and third place.",
-    image: "/achievements/achievement-01.jpg",
+    image: "/achievements/utkarsh.jpg",
     logo: "/achievements/logo-01.png",
   },
   {
@@ -83,7 +83,7 @@ export const nationalAchievements: Achievement[] = [
     position: "1st — Robowar (30 kg)",
     description:
       "National champions in the 30 kg robowar category at one of India's largest tech festivals.",
-    image: "/achievements/achievement-02.jpg",
+    image: "/achievements/IIT kanpur 2026.jpeg",
     logo: "/achievements/logo-02.png",
   },
   {
@@ -93,7 +93,7 @@ export const nationalAchievements: Achievement[] = [
     position: "1st Robowar (8 kg) · 1st Drone · 2nd LFR",
     description:
       "Triple podium finish across robowar, drone and line-following robot events.",
-    image: "/achievements/achievement-03.jpg",
+    image: "/achievements/IIT bHU 2.jpeg",
     logo: "/achievements/logo-03.png",
   },
   {
@@ -102,7 +102,7 @@ export const nationalAchievements: Achievement[] = [
     year: "February 2026",
     position: "1st Robosoccer · 1st Runner-up Robosumo",
     description: "Wins in robosoccer and a runner-up finish in robosumo.",
-    image: "/achievements/achievement-04.jpg",
+    image: "/achievements/srmu.jpg",
     logo: "/achievements/logo-04.png",
   },
   {
@@ -111,7 +111,7 @@ export const nationalAchievements: Achievement[] = [
     year: "February 2026",
     position: "1st — Robowar (15 kg)",
     description: "Champions in the 15 kg robowar at our own flagship technical festival.",
-    image: "/achievements/achievement-05.jpg",
+    image: "/achievements/AKTU States 2024.jpg",
     logo: "/achievements/logo-05.png",
   },
   {
@@ -120,7 +120,7 @@ export const nationalAchievements: Achievement[] = [
     year: "February 2026",
     position: "1st — Robowar (15 kg)",
     description: "First place in the 15 kg robowar arena.",
-    image: "/achievements/achievement-06.jpg",
+    image: "/achievements/NIMBUS 2026.jpeg",
     logo: "/achievements/logo-06.png",
   },
   {
@@ -129,7 +129,7 @@ export const nationalAchievements: Achievement[] = [
     year: "2026",
     position: "1st — Robowar (30 kg)",
     description: "Heavyweight 30 kg robowar champions.",
-    image: "/achievements/achievement-07.jpg",
+    image: "/achievements/IIT Jodhpur 2025.jpg",
     logo: "/achievements/logo-07.png",
   },
   {
@@ -138,7 +138,7 @@ export const nationalAchievements: Achievement[] = [
     year: "November 2025",
     position: "1st Drone · 1st LFR · 1st Runner-up Roborace",
     description: "Three podium finishes across drone, LFR and roborace categories.",
-    image: "/achievements/achievement-08.jpg",
+    image: "/achievements/SRMS Bariely.jpeg",
     logo: "/achievements/logo-08.png",
   },
   {
@@ -147,7 +147,7 @@ export const nationalAchievements: Achievement[] = [
     year: "November 2025",
     position: "2nd Runner-up — Robowar (8 kg)",
     description: "Podium finish in the 8 kg robowar category.",
-    image: "/achievements/achievement-09.jpg",
+    image: "/achievements/cognizance.jpg",
     logo: "/achievements/logo-09.png",
   },
   {
@@ -156,7 +156,7 @@ export const nationalAchievements: Achievement[] = [
     year: "October 2025",
     position: "1st Runner-up — Robowar (15 kg & 8 kg)",
     description: "Runner-up in both the 15 kg and 8 kg robowar categories.",
-    image: "/achievements/achievement-10.jpg",
+    image: "/achievements/cognizance02.jpg",
     logo: "/achievements/logo-10.png",
   },
   {
@@ -165,7 +165,7 @@ export const nationalAchievements: Achievement[] = [
     year: "October 2025",
     position: "1st Robowar (8 kg) · 2nd Runner-up Drone",
     description: "Champions in the 8 kg robowar with a podium finish in the drone event.",
-    image: "/achievements/achievement-11.jpg",
+    image: "/achievements/IIITM Gwalior.jpg",
     logo: "/achievements/logo-11.png",
   },
   {
@@ -175,7 +175,7 @@ export const nationalAchievements: Achievement[] = [
     position: "1st Runner-up — Robowar (30 kg) & Robosumo (8 kg)",
     description:
       "Double runner-up finish at the Technoxian World Cup, one of the world's largest robotics championships.",
-    image: "/achievements/achievement-12.jpg",
+    image: "/achievements/IIT Patna 2025.jpg",
     logo: "/achievements/logo-12.png",
   },
 ];
@@ -255,14 +255,113 @@ export const timeline: TimelineEntry[] = [
   },
 ];
 
-export const galleryImages: GalleryImage[] = Array.from({ length: 8 }, (_, i) => {
-  const n = String(i + 1).padStart(2, "0");
-  return {
-    src: `/achievements/competition-gallery-${n}.jpg`,
-    alt: "Competition photograph",
-    orientation: i % 3 === 1 ? "portrait" : "landscape",
-  };
-});
+export const galleryImages: GalleryImage[] = [
+  {
+    src: "/achievements/competition-gallery-01.jpg",
+    alt: "Grobots Team at Competition Field",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/competition-gallery-02.jpg",
+    alt: "Robot Testing and Inspection",
+    orientation: "portrait",
+  },
+  {
+    src: "/achievements/competition-gallery-03.jpg",
+    alt: "Arena Match Highlights",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/competition-gallery-04.jpg",
+    alt: "Robowar Arena Action",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/competition-gallery-05.jpg",
+    alt: "Podium Ceremony Celebration",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/competition-gallery-06.jpg",
+    alt: "Team Preparation in Pits",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/competition-gallery-07.jpg",
+    alt: "Hardware Tuning Session",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/AKTU States 2024.jpg",
+    alt: "AKTU State Level Championship 2024",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/IIITM Gwalior.jpg",
+    alt: "Infotsav at IIITM Gwalior",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/IIT Jodhpur 2025.jpg",
+    alt: "Prometeo at IIT Jodhpur",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/IIT Patna 2025.jpg",
+    alt: "Robotics Championship at IIT Patna",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/IIT bHU 2.jpeg",
+    alt: "Technex at IIT BHU Varanasi",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/IIT kanpur 2026.jpeg",
+    alt: "Techkriti 2026 Champion Trophy",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/NIMBUS 2026.jpeg",
+    alt: "Nimbus 2026 at NIT Hamirpur",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/SRMS Bariely.jpeg",
+    alt: "Competition Victory at SRMS Bareilly",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/Techkriti2025.jpg",
+    alt: "Techkriti IIT Kanpur Highlights",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/cognizance.jpg",
+    alt: "Cognizance Event Presentation",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/cognizance02.jpg",
+    alt: "Cognizance Technical Demonstration",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/nimbus2025.jpg",
+    alt: "Nimbus 2025 Arena",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/srmu.jpg",
+    alt: "Robotics Event at SRMU",
+    orientation: "landscape",
+  },
+  {
+    src: "/achievements/utkarsh.jpg",
+    alt: "Grobots Team Showcase",
+    orientation: "landscape",
+  },
+];
 
 export const clubStats: ClubStat[] = [
   { value: 10, suffix: "+", label: "Years of Excellence" },

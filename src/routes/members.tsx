@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { GraduationCap } from "lucide-react";
 
 import { MemberCard } from "@/components/site/member-card";
+import { SiteImage } from "@/components/site/media";
 import { PageTransition, Reveal } from "@/components/site/motion-primitives";
 import { Section, SectionHeading } from "@/components/site/section";
 import { chairpersons, coordinators, faculty, mentors } from "@/data/club";
@@ -54,16 +55,31 @@ function Members() {
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {faculty.map((person, i) => (
             <Reveal key={person.name} delay={i * 0.08} variant="spring">
-              <article className="tech-card h-full p-8 relative overflow-hidden flex flex-col justify-between">
+              <article className="tech-card h-full p-6 sm:p-8 relative overflow-hidden flex flex-col justify-between">
                 <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">FAC.CO.0{i+1}</span>
                 <div>
-                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-secondary text-accent">
-                    <GraduationCap className="h-5 w-5" aria-hidden="true" />
-                  </span>
-                  <h3 className="mt-6 font-display text-xl font-bold text-foreground">{person.name}</h3>
-                  <p className="mt-2 text-xs font-mono tracking-wider text-accent uppercase">
-                    {person.role}
-                  </p>
+                  <div className="flex items-center gap-4">
+                    {person.photo ? (
+                      <SiteImage
+                        src={person.photo}
+                        alt={`Portrait of ${person.name}`}
+                        label={person.name}
+                        className="h-20 w-20 shrink-0 rounded-2xl border border-border aspect-square"
+                        imgClassName="object-cover object-center"
+                        overlay={false}
+                      />
+                    ) : (
+                      <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-border bg-secondary text-accent shrink-0">
+                        <GraduationCap className="h-6 w-6" aria-hidden="true" />
+                      </span>
+                    )}
+                    <div>
+                      <h3 className="font-display text-xl font-bold text-foreground">{person.name}</h3>
+                      <p className="mt-1 text-xs font-mono tracking-wider text-accent uppercase">
+                        {person.role}
+                      </p>
+                    </div>
+                  </div>
                   <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
                     {person.bio}
                   </p>
@@ -79,7 +95,7 @@ function Members() {
         <SectionHeading
           eyebrow="02"
           title="Mentors"
-          description="Senior mentors and former Club Leads who continue to guide Grobots."
+          description="Senior mentors guiding Grobots through technical expertise and hands-on experience."
         />
         <div className="mt-14 grid gap-5 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {mentors.map((member, i) => (

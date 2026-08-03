@@ -24,7 +24,7 @@ export function MemberCard({ member, delay = 0 }: { member: Member; delay?: numb
               alt={`Portrait of ${member.name}`}
               label={initials(member.name)}
               className="h-full w-full rounded-none border-0"
-              imgClassName="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+              imgClassName="object-cover object-center transition-transform duration-500 group-hover:scale-105"
               overlay={false}
             />
           ) : (

@@ -127,7 +127,7 @@ function Achievements() {
         />
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {nationalAchievements.map((a, i) => (
-            <Reveal key={a.image} delay={i * 0.05} className="h-full">
+            <Reveal key={a.event + a.venue} delay={i * 0.05} className="h-full">
               <article className="surface-card group flex h-full flex-col overflow-hidden rounded-2xl">
                 <SiteImage
                   src={a.image}
@@ -159,10 +159,10 @@ function Achievements() {
 
       {/* 4 — TIMELINE */}
       <Section className="border-t border-border">
-        <SectionHeading eyebrow="Timeline" title="A decade of milestones" />
+        <SectionHeading eyebrow="Recent Milestones" title="A decade of milestones" />
         <ol className="relative mt-12 space-y-8 before:absolute before:top-3 before:bottom-3 before:left-[0.4375rem] before:w-px before:bg-border sm:space-y-10">
           {timeline.map((t, i) => (
-            <Reveal key={t.image} as="li" delay={i * 0.05} className="relative pl-8 sm:pl-12">
+            <Reveal key={t.competition + t.year} as="li" delay={i * 0.05} className="relative pl-8 sm:pl-12">
               <span
                 className="absolute top-3 left-0 h-3.5 w-3.5 rounded-full bg-accent ring-4 ring-accent/15"
                 aria-hidden="true"

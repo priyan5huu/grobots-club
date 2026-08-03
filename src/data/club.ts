@@ -37,25 +37,34 @@ export const faculty: Member[] = [
     name: "Er. Uddaish Porov",
     role: "Assistant Professor — Electronics & Communication Engineering",
     bio: "Faculty Coordinator guiding the club's embedded systems, electronics and competition strategy.",
+    photo: "/team/Er Uddaish Porov.jpeg",
   },
   {
     name: "Dr. Sunil Kumar Yadav",
     role: "Head of Department — Mechanical Engineering",
     bio: "Faculty Coordinator mentoring mechanical design, fabrication and structural engineering work.",
+    photo: "/team/Sunil Sir.jpeg",
   },
 ];
 
 export const mentors: Member[] = [
   {
+    name: "Ankit Mishra",
+    role: "Mentor",
+    branch: "Mechanical Engineering",
+    batch: "2024",
+    photo: "/team/ankit-mentor.jpg",
+  },
+  {
     name: "Harsh Saxena",
-    role: "Former Club Lead",
+    role: "Mentor",
     branch: "Data Science",
     batch: "2026",
     photo: "/team/harsh-saxena.jpg",
   },
   {
     name: "Prakriti Rai",
-    role: "Former Club Lead",
+    role: "Mentor",
     branch: "Computer Science & Engineering",
     batch: "2026",
     photo: "/team/prakriti-rai.jpg",
@@ -95,22 +104,29 @@ export const mentors: Member[] = [
     batch: "2026",
     photo: "/team/saarthak-pandey.jpg",
   },
-  {
-    name: "Ankit",
-    role: "Mentor",
-    branch: "Mechanical Engineering",
-    batch: "2024",
-    photo: "/team/ankit-mentor.jpg",
-  },
 ];
 
 export const chairpersons: Member[] = [
+  {
+    name: "Priyanshu Pandey",
+    role: "Chairperson",
+    branch: "Data Science",
+    batch: "2027",
+    photo: "/team/priyanshu-pandey.jpeg",
+  },
+  {
+    name: "Mayank Yadav",
+    role: "Chairperson",
+    branch: "Data Science",
+    batch: "2027",
+    photo: "/team/mayank-yadav.jpg",
+  },
   {
     name: "Priyanshu Choudhary",
     role: "Chairperson",
     branch: "Electronics & Communication Engineering",
     batch: "2027",
-    photo: "/team/priyanshu-choudhary.jpg",
+    photo: "/team/priyanshu-choudhary.jpeg",
   },
   {
     name: "Aman Sindhi",
@@ -125,13 +141,6 @@ export const chairpersons: Member[] = [
     branch: "Artificial Intelligence",
     batch: "2027",
     photo: "/team/vansh-goel.jpg",
-  },
-  {
-    name: "Mayank Yadav",
-    role: "Chairperson",
-    branch: "Data Science",
-    batch: "2027",
-    photo: "/team/mayank-yadav.jpg",
   },
   {
     name: "Shatakchi Gupta",
@@ -161,13 +170,6 @@ export const chairpersons: Member[] = [
     batch: "2027",
     photo: "/team/vaneesha-sinha.jpg",
   },
-  {
-    name: "Priyanshu Pandey",
-    role: "Chairperson",
-    branch: "Data Science",
-    batch: "2027",
-    photo: "/team/priyanshu-pandey.jpg",
-  },
 ];
 
 export const coordinators: Member[] = [
@@ -183,67 +185,84 @@ export const coordinators: Member[] = [
     role: "Coordinator",
     branch: "Information Technology",
     batch: "2028",
+    photo: "/team/krish.jpeg",
   },
   {
     name: "Madiha Khan",
     role: "Coordinator",
     branch: "Artificial Intelligence & Machine Learning",
     batch: "2028",
+    photo: "/team/madiha khan.jpeg",
   },
   {
     name: "Sanskar Yadav",
     role: "Coordinator",
     branch: "Artificial Intelligence & Machine Learning",
     batch: "2028",
-    photo: "/team/sanskar.jpg",
+    photo: "/team/sanskar yadav.jpeg",
   },
   {
     name: "Vibhor Singh",
     role: "Coordinator",
     branch: "Data Science",
     batch: "2028",
+    photo: "/team/vibhor singh.png",
   },
   {
     name: "Eshika Verma",
     role: "Coordinator",
     branch: "Computer Science",
     batch: "2028",
+    photo: "/team/Eshika Verma.jpeg",
   },
   {
     name: "Adrija Singh",
     role: "Coordinator",
     branch: "Computer Science",
     batch: "2028",
+    photo: "/team/adrija .jpeg",
   },
   {
     name: "Priya Patel",
     role: "Coordinator",
     branch: "Computer Science",
     batch: "2028",
+    photo: "/team/priya patel.jpeg",
   },
   {
     name: "Utkarsh Pathak",
     role: "Coordinator",
     branch: "Electronics & Communication Engineering",
     batch: "2028",
+    photo: "/team/utkarsh pathak.jpeg",
   },
   {
     name: "Aarnav Garg",
     role: "Coordinator",
     branch: "Artificial Intelligence & Machine Learning",
     batch: "2028",
+    photo: "/team/aarnav garg.jpeg",
   },
   {
     name: "Asmi Tiwari",
     role: "Coordinator",
     branch: "Computer Science",
     batch: "2028",
+    photo: "/team/asmi.jpeg",
   },
   {
     name: "Suryansh Singh",
     role: "Coordinator",
     branch: "Internet of Things",
     batch: "2028",
+    photo: "/team/suryansh.jpeg",
+  },
+  {
+    name: "Atharv Singh",
+    role: "Coordinator",
+    branch: "Computer Science",
+    batch: "2028",
+    photo: "/team/atharav-singh.jpg",
   },
 ];
 

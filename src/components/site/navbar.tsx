@@ -85,7 +85,9 @@ export function Navbar() {
 
         <div className="flex items-center gap-3">
           <a
-            href={`mailto:${club.email}`}
+            href={club.whatsapp}
+            target="_blank"
+            rel="noreferrer noopener"
             className="hidden rounded-full border border-input bg-secondary/35 backdrop-blur-xs px-5 py-2.5 text-[0.8125rem] font-bold tracking-[0.01em] transition-all duration-300 hover:border-accent/50 hover:bg-secondary/80 hover:shadow-glow-violet sm:inline-flex transform hover:-translate-y-0.5"
           >
             Get In Touch
