@@ -14,17 +14,9 @@ import {
   Trophy,
 } from "lucide-react";
 
-import gantavyaHero from "@/assets/gantavya-hero.jpg";
-import robowars from "@/assets/robowars.jpg";
-import drone from "@/assets/drone.jpg";
+const gantavyaHero = "/gantavya/gantavya-hero-ai.svg";
 import lab1 from "@/assets/lab-1.jpg";
-import lab2 from "@/assets/lab-2.jpg";
-import autonomous from "@/assets/event-autonomous.jpg";
-import soccer from "@/assets/event-soccer.jpg";
-import roborace from "@/assets/event-roborace.jpg";
-import robosumo from "@/assets/event-robosumo.jpg";
-import workshop from "@/assets/gantavya-workshop.jpg";
-import prizes from "@/assets/gantavya-prizes.jpg";
+// Event hero images are served from public/gantavya/ to allow easy updates
 import { FeatureCard } from "@/components/site/cards";
 import { LightboxGallery } from "@/components/site/lightbox-gallery";
 import { Counter, PageTransition, Reveal } from "@/components/site/motion-primitives";
@@ -43,8 +35,8 @@ export const Route = createFileRoute("/gantavya")({
       { property: "og:title", content: "GANTAVYA — Where Innovation Meets Competition" },
       {
         property: "og:description",
-        content:
-          "Autonomous, Drone Challenge, Robowars, Soccer, Roborace and Robosumo — three days of robotics competition at SRMCEM, Lucknow.",
+            content:
+              "Autonomous, Drone Challenge, Robowars, Soccer, Roborace and Robosumo — a celebration of robotics competition at SRMCEM, Lucknow.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -58,37 +50,37 @@ export const Route = createFileRoute("/gantavya")({
 const events = [
   {
     icon: Bot,
-    image: autonomous,
+    image: "/gantavya/autonomous.jpg",
     title: "Autonomous",
     text: "Design and program autonomous robots capable of navigating challenging tracks without human intervention.",
   },
   {
     icon: Plane,
-    image: drone,
+    image: "/gantavya/drone.jpg",
     title: "Drone Challenge",
     text: "Test precision flying, aerial navigation and piloting skills in exciting drone-based challenges.",
   },
   {
     icon: Swords,
-    image: robowars,
+    image: "/gantavya/robowars.jpg",
     title: "Robowars",
     text: "The ultimate battle arena where powerful combat robots compete in intense one-on-one matches.",
   },
   {
     icon: Target,
-    image: soccer,
+    image: "/gantavya/soccer.jpg",
     title: "Soccer",
     text: "Develop intelligent robots that compete in fast-paced robotic football matches emphasising teamwork and strategy.",
   },
   {
     icon: Gauge,
-    image: roborace,
+    image: "/gantavya/roborace.jpg",
     title: "Roborace",
     text: "Build high-speed robots capable of navigating challenging racing tracks with precision and stability.",
   },
   {
     icon: Trophy,
-    image: robosumo,
+    image: "/gantavya/robosumo.jpg",
     title: "Robosumo",
     text: "Engineer compact yet powerful robots to push opponents out of the arena using intelligent mechanical design.",
   },
@@ -118,40 +110,17 @@ const reasons = [
 ];
 
 const gallery = [
-  {
-    src: robowars,
-    alt: "Combat robots facing off in the GANTAVYA arena",
-    label: "Competition Arena",
-    className: "col-span-2 row-span-2",
-  },
-  { src: workshop, alt: "Students at a robotics workshop", label: "Workshops" },
+  { src: "/gantavya/robowars.jpg", alt: "Combat robots facing off in the GANTAVYA arena", label: "Competition Arena", className: "col-span-2 row-span-2" },
+  { src: "/gantavya/autonomous.jpg", alt: "Autonomous robot navigating the arena", label: "Autonomous" },
+  { src: "/gantavya/drone.jpg", alt: "Drone challenge in action", label: "Drone Challenge" },
+  { src: "/gantavya/roborace.jpg", alt: "Roborace action shot", label: "Roborace" },
+  { src: "/gantavya/soccer.jpg", alt: "Robo Soccer match", label: "Soccer" },
+  { src: "/gantavya/robosumo.jpg", alt: "Robosumo match", label: "Robosumo" },
   { src: lab1, alt: "Technical session in progress", label: "Technical Sessions" },
-  { src: prizes, alt: "Winners on stage during prize distribution", label: "Prize Distribution" },
-  { src: lab2, alt: "Team repairing electronics in the pit area", label: "Behind the Scenes" },
-  {
-    src: gantavyaHero,
-    alt: "Team gathered under the main event lighting",
-    label: "Team Moments",
-    className: "col-span-2",
-  },
+  { src: "/gantavya/gantavya price distribution.jpg", alt: "Winners on stage during prize distribution", label: "Prize Distribution" },
 ];
 
-const timeline = [
-  {
-    day: "Day 1",
-    items: ["Registration", "Opening Ceremony", "Technical Workshops", "Preliminary Rounds"],
-  },
-  {
-    day: "Day 2",
-    items: [
-      "Robotics Competitions",
-      "Technical Challenges",
-      "Research Presentations",
-      "Networking",
-    ],
-  },
-  { day: "Day 3", items: ["Final Battles", "Award Ceremony", "Closing Ceremony"] },
-];
+// timeline removed per content update — replaced by photo moments in the gallery
 
 const stats = [
   { value: 10, suffix: "+", label: "Years of Excellence" },
@@ -220,7 +189,7 @@ function Gantavya() {
           <SectionHeading eyebrow="About GANTAVYA" title="More Than a Technical Fest" />
           <Reveal delay={0.1} className="space-y-5 text-sm leading-relaxed text-muted-foreground sm:text-base" variant="heavy">
             <p>
-              Held over two to three exciting days, GANTAVYA provides a platform for students
+              Held over multiple exciting days, GANTAVYA provides a platform for students
               from SRMCEM and institutions across the country to compete, innovate and showcase
               their technical talent. Beyond robotics competitions, the festival encourages
               collaboration, creativity and the exchange of ideas through workshops, technical
@@ -294,7 +263,7 @@ function Gantavya() {
       <Section id="gallery">
         <SectionHeading
           eyebrow="GANTAVYA Experience"
-          title="Three days, captured"
+          title="Moments from the field"
           description="Official festival photographs. Tap any frame to open the lightbox."
         />
         <div className="mt-14">
@@ -303,33 +272,7 @@ function Gantavya() {
       </Section>
 
       {/* TIMELINE */}
-      <Section className="border-y border-border">
-        <SectionHeading eyebrow="Timeline" title="How the festival unfolds" />
-        <ol className="relative mt-14 space-y-2 before:absolute before:top-2 before:bottom-2 before:left-[0.67rem] before:w-px before:border-l before:border-dashed before:border-accent/30 sm:space-y-4">
-          {timeline.map((block, i) => (
-            <Reveal key={block.day} as="li" delay={i * 0.08} className="relative pl-10 pb-8 last:pb-0" variant="swift">
-              <span
-                className="absolute top-1.5 left-[0.22rem] z-10 flex h-4 w-4 items-center justify-center rounded-full bg-background border-2 border-accent"
-                aria-hidden="true"
-              >
-                <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse" />
-              </span>
-              <span className="tech-badge w-fit">{block.day}</span>
-              <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                {block.items.map((item) => (
-                  <li
-                    key={item}
-                    className="tech-card px-5 py-4 font-display text-sm font-semibold text-foreground flex items-center justify-between"
-                  >
-                    <span>{item}</span>
-                    <span className="font-mono text-[8px] text-muted-foreground/30">// STAT</span>
-                  </li>
-                ))}
-              </ul>
-            </Reveal>
-          ))}
-        </ol>
-      </Section>
+      {/* Timeline removed — replaced by expanded gallery Moments Captured */}
 
       {/* STATS */}
       <Section>

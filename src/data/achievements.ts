@@ -67,16 +67,6 @@ export const milestones: Milestone[] = [
 /** Official competition record — newest first. */
 export const nationalAchievements: Achievement[] = [
   {
-    event: "Xenium '26",
-    venue: "LPCPS — Lucknow",
-    year: "April 2026",
-    position: "1st & 3rd — Roborace",
-    description:
-      "Swept the roborace podium with two entries, taking both first and third place.",
-    image: "/achievements/utkarsh.jpg",
-    logo: "/achievements/logo-01.png",
-  },
-  {
     event: "Techkriti '26",
     venue: "IIT Kanpur",
     year: "March 2026",
@@ -111,7 +101,7 @@ export const nationalAchievements: Achievement[] = [
     year: "February 2026",
     position: "1st — Robowar (15 kg)",
     description: "Champions in the 15 kg robowar at our own flagship technical festival.",
-    image: "/achievements/AKTU States 2024.jpg",
+    image: "/public/achievements/gantavya26.jpeg",
     logo: "/achievements/logo-05.png",
   },
   {
@@ -129,26 +119,8 @@ export const nationalAchievements: Achievement[] = [
     year: "2026",
     position: "1st — Robowar (30 kg)",
     description: "Heavyweight 30 kg robowar champions.",
-    image: "/achievements/IIT Jodhpur 2025.jpg",
+    image: "public/achievements/iit jodhpur 2026.jpeg",
     logo: "/achievements/logo-07.png",
-  },
-  {
-    event: "Botfiesta '25",
-    venue: "MUIT — Lucknow",
-    year: "November 2025",
-    position: "1st Drone · 1st LFR · 1st Runner-up Roborace",
-    description: "Three podium finishes across drone, LFR and roborace categories.",
-    image: "/achievements/SRMS Bariely.jpeg",
-    logo: "/achievements/logo-08.png",
-  },
-  {
-    event: "Sphinx '25",
-    venue: "MNIT Jaipur",
-    year: "November 2025",
-    position: "2nd Runner-up — Robowar (8 kg)",
-    description: "Podium finish in the 8 kg robowar category.",
-    image: "/achievements/cognizance.jpg",
-    logo: "/achievements/logo-09.png",
   },
   {
     event: "Concetto '25",
@@ -156,7 +128,7 @@ export const nationalAchievements: Achievement[] = [
     year: "October 2025",
     position: "1st Runner-up — Robowar (15 kg & 8 kg)",
     description: "Runner-up in both the 15 kg and 8 kg robowar categories.",
-    image: "/achievements/cognizance02.jpg",
+    image: "/public/achievements/Concetto '25 IIT (ISM) Dhanbad.jpeg",
     logo: "/achievements/logo-10.png",
   },
   {
@@ -175,7 +147,7 @@ export const nationalAchievements: Achievement[] = [
     position: "1st Runner-up — Robowar (30 kg) & Robosumo (8 kg)",
     description:
       "Double runner-up finish at the Technoxian World Cup, one of the world's largest robotics championships.",
-    image: "/achievements/IIT Patna 2025.jpg",
+    image: "/achievements/technoxian world cup.png",
     logo: "/achievements/logo-12.png",
   },
 ];
@@ -185,7 +157,7 @@ export const timeline: TimelineEntry[] = [
     year: "August 2025",
     competition: "Technoxian World Cup '25 — Noida",
     achievement: "1st Runner-up in Robowar (30 kg) and Robosumo (8 kg)",
-    image: "/achievements/timeline-01.jpg",
+    image: "/achievements/technoxian world cup.png",
   },
   {
     year: "October 2025",
@@ -199,18 +171,7 @@ export const timeline: TimelineEntry[] = [
     achievement: "1st Runner-up in Robowar (15 kg) and Robowar (8 kg)",
     image: "/achievements/timeline-03.jpg",
   },
-  {
-    year: "November 2025",
-    competition: "Botfiesta '25 — MUIT Lucknow",
-    achievement: "1st in Drone, 1st in LFR, 1st Runner-up in Roborace",
-    image: "/achievements/timeline-04.jpg",
-  },
-  {
-    year: "November 2025",
-    competition: "Sphinx '25 — MNIT Jaipur",
-    achievement: "2nd Runner-up in Robowar (8 kg)",
-    image: "/achievements/timeline-05.jpg",
-  },
+  
   {
     year: "February 2026",
     competition: "Nimbus '26 — NIT Hamirpur",
@@ -249,11 +210,12 @@ export const timeline: TimelineEntry[] = [
   },
   {
     year: "April 2026",
-    competition: "Xenium '26 — LPCPS, Lucknow",
-    achievement: "1st and 3rd in Roborace",
+    competition: "",
+    achievement: "",
     image: "/achievements/timeline-12.jpg",
   },
 ];
+
 
 export const galleryImages: GalleryImage[] = [
   {

@@ -170,7 +170,7 @@ export const projects: Project[] = [
       { label: "Control Stack", value: "32-bit Flight Controller" },
       { label: "Battery", value: "High-Discharge LiPo" },
       { label: "Applications", value: "Obstacle Racing & Payload" },
-      { label: "Competition", value: "Technex '26, Botfiesta '25" }
+      { label: "Competition", value: "Technex '26" }
     ],
     highlights: [
       "High-power carbon fiber airframe designed for maximum agility",
@@ -189,7 +189,7 @@ export const projects: Project[] = [
     ],
     competitionHistory: [
       { event: "Technex '26", venue: "IIT BHU", year: "2026", result: "1st Place Drone" },
-      { event: "Botfiesta '25", venue: "MUIT", year: "2025", result: "1st Place Drone" },
+      
       { event: "Infotsav '25", venue: "IIITM Gwalior", year: "2025", result: "2nd Runner-up" }
     ],
     achievements: [],
