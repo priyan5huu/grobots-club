@@ -208,12 +208,6 @@ export const timeline: TimelineEntry[] = [
     achievement: "1st in Robowar (30 kg)",
     image: "/achievements/timeline-11.jpg",
   },
-  {
-    year: "April 2026",
-    competition: "",
-    achievement: "",
-    image: "/achievements/timeline-12.jpg",
-  },
 ];
 
 
