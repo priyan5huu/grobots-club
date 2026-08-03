@@ -41,7 +41,8 @@ function Members() {
             The people who <span className="text-gradient">make it move</span>
           </h1>
           <p className="mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground">
-            Faculty coordinators, senior mentors, student chairpersons, and coordinators directing engineering, operations, design and logistics.
+            Faculty coordinators, senior mentors, student chairpersons, and coordinators directing
+            engineering, operations, design and logistics.
           </p>
         </Reveal>
       </Section>
@@ -56,7 +57,9 @@ function Members() {
           {faculty.map((person, i) => (
             <Reveal key={person.name} delay={i * 0.08} variant="spring">
               <article className="tech-card h-full p-6 sm:p-8 relative overflow-hidden flex flex-col justify-between">
-                <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">FAC.CO.0{i+1}</span>
+                <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">
+                  FAC.CO.0{i + 1}
+                </span>
                 <div>
                   <div className="flex items-center gap-4">
                     {person.photo ? (
@@ -74,15 +77,15 @@ function Members() {
                       </span>
                     )}
                     <div>
-                      <h3 className="font-display text-xl font-bold text-foreground">{person.name}</h3>
+                      <h3 className="font-display text-xl font-bold text-foreground">
+                        {person.name}
+                      </h3>
                       <p className="mt-1 text-xs font-mono tracking-wider text-accent uppercase">
                         {person.role}
                       </p>
                     </div>
                   </div>
-                  <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
-                    {person.bio}
-                  </p>
+                  <p className="mt-5 text-sm leading-relaxed text-muted-foreground">{person.bio}</p>
                 </div>
                 <div className="mt-6 h-px w-full bg-linear-to-r from-transparent via-border to-transparent opacity-40" />
               </article>
@@ -129,7 +132,6 @@ function Members() {
           ))}
         </div>
       </Section>
-
     </PageTransition>
   );
 }

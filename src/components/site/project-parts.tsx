@@ -40,7 +40,9 @@ export function ProjectPreviewCard({
           </span>
         </div>
         <div className="flex flex-1 flex-col p-6 sm:p-7 relative">
-          <p className="font-mono text-[0.625rem] tracking-[0.2em] text-accent uppercase">{project.category}</p>
+          <p className="font-mono text-[0.625rem] tracking-[0.2em] text-accent uppercase">
+            {project.category}
+          </p>
           <h3 className="mt-2 font-display text-xl font-bold tracking-tight text-foreground group-hover:text-accent transition-colors duration-300">
             {project.name}
           </h3>
@@ -104,9 +106,6 @@ export function SwipeGallery({ images }: { images: ProjectImage[] }) {
               label={image.label}
               className="aspect-4/3 rounded-xl border-0"
             />
-            <figcaption className="mt-3 px-1 text-[0.625rem] font-mono tracking-[0.2em] text-muted-foreground uppercase">
-              {image.label}
-            </figcaption>
           </figure>
         </Reveal>
       ))}
@@ -133,9 +132,7 @@ export function ProjectAchievementCard({
         />
         <div className="flex flex-1 flex-col p-6 relative">
           <div className="flex items-center gap-3">
-            <span className="tech-badge">
-              {achievement.position}
-            </span>
+            <span className="tech-badge">{achievement.position}</span>
             <span className="font-mono text-[0.6875rem] tracking-[0.18em] text-muted-foreground uppercase">
               {achievement.year}
             </span>
@@ -163,4 +160,3 @@ export function EmptyState({ children }: { children: string }) {
     </Reveal>
   );
 }
-

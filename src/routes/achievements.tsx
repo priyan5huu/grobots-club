@@ -52,6 +52,9 @@ function Achievements() {
           aria-hidden="true"
           width={1920}
           height={1088}
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-35 filter saturate-[0.8]"
         />
         <div
@@ -72,22 +75,21 @@ function Achievements() {
               Celebrating Innovation, Engineering Excellence &amp; National Recognition
             </p>
             <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              For more than a decade, Grobots has proudly represented SRMCEM at
-              prestigious national robotics competitions while inspiring innovation through
-              projects, technical events, and engineering excellence.
+              For more than a decade, Grobots has proudly represented SRMCEM at prestigious national
+              robotics competitions while inspiring innovation through projects, technical events,
+              and engineering excellence.
             </p>
           </Reveal>
-          
-          <span className="absolute bottom-0 right-0 font-mono text-[9px] text-muted-foreground/30 select-none hidden md:block">ROB.SYS.RECORDS // 2014_2026</span>
+
+          <span className="absolute bottom-0 right-0 font-mono text-[9px] text-muted-foreground/30 select-none hidden md:block">
+            ROB.SYS.RECORDS // 2014_2026
+          </span>
         </div>
       </section>
 
       {/* 2 — MAJOR MILESTONES */}
       <Section className="border-t border-border">
-        <SectionHeading
-          eyebrow="Major Milestones"
-          title="State gold, twice over"
-        />
+        <SectionHeading eyebrow="Major Milestones" title="State gold, twice over" />
         <div className="mt-12 grid gap-6 lg:grid-cols-2 lg:gap-8">
           {milestones.map((m, i) => (
             <Reveal key={m.year} delay={i * 0.08} className="h-full">
@@ -159,30 +161,28 @@ function Achievements() {
 
       {/* 4 — TIMELINE */}
       <Section className="border-t border-border">
-        <SectionHeading eyebrow="Recent Milestones" title="A decade of milestones" />
+        <SectionHeading eyebrow="Timeline" title="Last Seasons Achievements" />
         <ol className="relative mt-12 space-y-8 before:absolute before:top-3 before:bottom-3 before:left-[0.4375rem] before:w-px before:bg-border sm:space-y-10">
           {timeline.map((t, i) => (
-            <Reveal key={t.competition + t.year} as="li" delay={i * 0.05} className="relative pl-8 sm:pl-12">
+            <Reveal
+              key={t.competition + t.year}
+              as="li"
+              delay={i * 0.05}
+              className="relative pl-8 sm:pl-12"
+            >
               <span
                 className="absolute top-3 left-0 h-3.5 w-3.5 rounded-full bg-accent ring-4 ring-accent/15"
                 aria-hidden="true"
               />
-              <div className="surface-card group grid gap-5 rounded-2xl p-4 sm:grid-cols-[14rem_1fr] sm:items-center sm:p-5">
-                <SiteImage
-                  src={t.image}
-                  alt={t.competition}
-                  label={`Timeline ${String(i + 1).padStart(2, "0")}`}
-                  className="aspect-16/10 rounded-xl"
-                />
-                <div>
+              <div className="surface-card rounded-2xl p-5 sm:p-6">
+                <div className="flex flex-wrap items-center gap-3">
                   <p className="eyebrow">{t.year}</p>
-                  <h3 className="mt-2 font-display text-lg font-semibold sm:text-xl">
-                    {t.competition}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    {t.achievement}
-                  </p>
+                  <span className="h-1 w-1 rounded-full bg-accent/60" aria-hidden="true" />
+                  <h3 className="font-display text-lg font-semibold sm:text-xl">{t.competition}</h3>
                 </div>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  {t.achievement}
+                </p>
               </div>
             </Reveal>
           ))}
@@ -203,9 +203,7 @@ function Achievements() {
                 src={g.src}
                 alt={g.alt}
                 label={`Gallery ${String(i + 1).padStart(2, "0")}`}
-                className={
-                  g.orientation === "portrait" ? "aspect-3/4" : "aspect-4/3"
-                }
+                className={g.orientation === "portrait" ? "aspect-3/4" : "aspect-4/3"}
               />
             </Reveal>
           ))}
@@ -233,10 +231,7 @@ function Achievements() {
 
       {/* 7 — HALL OF FAME */}
       <Section className="border-t border-border">
-        <SectionHeading
-          eyebrow="Hall of Fame"
-          title="Our proudest moments"
-        />
+        <SectionHeading eyebrow="Hall of Fame" title="Our proudest moments" />
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {hallOfFame.map((h, i) => (
             <Reveal key={h.title + h.year} delay={i * 0.06} className="h-full">
@@ -268,36 +263,34 @@ function Achievements() {
       {/* 8 — CTA */}
       <Section className="border-t border-border">
         <div className="absolute inset-0 -z-30 bg-background/90" />
-        <Reveal className="tech-card relative overflow-hidden px-6 py-16 text-center sm:px-12 sm:py-20" variant="spring">
+        <Reveal
+          className="tech-card relative overflow-hidden px-6 py-16 text-center sm:px-12 sm:py-20"
+          variant="spring"
+        >
           {/* Cyber accents */}
-          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">[SYS.CHPTR.NEXT]</span>
-          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">[2026_RECRUIT]</span>
+          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">
+            [SYS.CHPTR.NEXT]
+          </span>
+          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">
+            [2026_RECRUIT]
+          </span>
 
           <div className="flex items-center justify-center gap-2 mb-4 font-mono text-[0.625rem] tracking-[0.25em] text-accent uppercase justify-center">
             <span className="text-accent/60">//</span>
             <span>Next chapter</span>
           </div>
 
-          <h2 className={cn("mt-4 text-foreground", ctaHeading)}>
-            The Journey Continues
-          </h2>
+          <h2 className={cn("mt-4 text-foreground", ctaHeading)}>The Journey Continues</h2>
           <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
             Every competition, every robot, and every challenge pushes us one step closer to
-            engineering excellence. Join Grobots and become part of the next
-            chapter.
+            engineering excellence. Join Grobots and become part of the next chapter.
           </p>
           <div className={actionRow}>
-            <a
-              href={`mailto:${club.email}`}
-              className={btnPrimary}
-            >
+            <a href={`mailto:${club.email}`} className={btnPrimary}>
               <Award className="mr-2 h-4 w-4" aria-hidden="true" />
               Join the Club
             </a>
-            <Link
-              to="/gantavya"
-              className={btnSecondary}
-            >
+            <Link to="/gantavya" className={btnSecondary}>
               Explore GANTAVYA
             </Link>
           </div>

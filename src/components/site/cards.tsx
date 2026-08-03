@@ -33,14 +33,16 @@ export function FeatureCard({
                 <Icon className="h-4 w-4" aria-hidden="true" />
               </span>
             ) : null}
-            <span className="font-mono text-[9px] text-muted-foreground/30 select-none group-hover:text-accent/30 transition-colors duration-300">// 0x{(title.charCodeAt(0) || 0).toString(16).toUpperCase()}</span>
+            <span className="font-mono text-[9px] text-muted-foreground/30 select-none group-hover:text-accent/30 transition-colors duration-300">
+              // 0x{(title.charCodeAt(0) || 0).toString(16).toUpperCase()}
+            </span>
           </div>
           <h3 className="mt-5 font-display text-[1.125rem] font-bold tracking-tight text-foreground group-hover:text-accent transition-colors duration-300">
             {title}
           </h3>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{children}</p>
         </div>
-        
+
         {/* Subtle engineering line decor at bottom of card */}
         <div className="mt-6 h-px w-full bg-linear-to-r from-transparent via-border to-transparent opacity-40 group-hover:via-accent/20 transition-all duration-300" />
       </article>
@@ -104,15 +106,9 @@ export function GalleryGrid({
               {...(image.label ? { label: image.label } : {})}
               className="aspect-4/3 rounded-xl border-0"
             />
-            {image.label ? (
-              <figcaption className="mt-3 px-1 text-[0.625rem] font-mono tracking-[0.2em] text-muted-foreground uppercase">
-                {image.label}
-              </figcaption>
-            ) : null}
           </figure>
         </Reveal>
       ))}
     </div>
   );
 }
-

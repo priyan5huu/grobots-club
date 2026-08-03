@@ -23,10 +23,7 @@ export const Route = createFileRoute("/projects/$slug")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [
-          { title: "Project unavailable | Grobots" },
-          { name: "robots", content: "noindex" },
-        ],
+        meta: [{ title: "Project unavailable | Grobots" }, { name: "robots", content: "noindex" }],
       };
     }
     const { project } = loaderData;
@@ -77,6 +74,7 @@ function ProjectDetail() {
           alt={`${project.name} — ${project.category}`}
           label={`${project.name} hero image`}
           className="absolute inset-0 -z-20 h-full rounded-none border-0"
+          priority
           imgClassName="opacity-35 group-hover:scale-100"
           overlay={false}
         />
@@ -118,8 +116,10 @@ function ProjectDetail() {
               ))}
             </ul>
           </Reveal>
-          
-          <span className="absolute bottom-0 right-0 font-mono text-[8px] text-muted-foreground/30 hidden md:block">SYS.SPEC.DUMP // {project.slug.toUpperCase()}</span>
+
+          <span className="absolute bottom-0 right-0 font-mono text-[8px] text-muted-foreground/30 hidden md:block">
+            SYS.SPEC.DUMP // {project.slug.toUpperCase()}
+          </span>
         </div>
       </section>
 
@@ -139,8 +139,12 @@ function ProjectDetail() {
           </div>
           <Reveal delay={0.1} variant="spring">
             <div className="tech-card p-6 sm:p-7 relative overflow-hidden">
-              <span className="absolute top-2 right-3 font-mono text-[8px] text-muted-foreground/30">// FEAT</span>
-              <p className="font-mono text-[0.6875rem] font-bold tracking-[0.25em] text-accent uppercase mb-4">Engineering Highlights</p>
+              <span className="absolute top-2 right-3 font-mono text-[8px] text-muted-foreground/30">
+                // FEAT
+              </span>
+              <p className="font-mono text-[0.6875rem] font-bold tracking-[0.25em] text-accent uppercase mb-4">
+                Engineering Highlights
+              </p>
               <ul className="mt-6 space-y-4">
                 {project.highlights.map((item) => (
                   <li key={item} className="flex gap-3">
@@ -148,9 +152,7 @@ function ProjectDetail() {
                       className="mt-0.5 h-4 w-4 shrink-0 text-accent"
                       aria-hidden="true"
                     />
-                    <span className="text-sm leading-relaxed text-muted-foreground">
-                      {item}
-                    </span>
+                    <span className="text-sm leading-relaxed text-muted-foreground">{item}</span>
                   </li>
                 ))}
               </ul>
@@ -186,9 +188,6 @@ function ProjectDetail() {
                   label={diagram.label}
                   className="aspect-16/10 rounded-xl border-0"
                 />
-                <figcaption className="mt-3 px-1 text-[0.6875rem] font-mono tracking-[0.18em] text-muted-foreground uppercase">
-                  {diagram.label}
-                </figcaption>
               </figure>
             </Reveal>
           ))}
@@ -225,8 +224,13 @@ function ProjectDetail() {
                 </thead>
                 <tbody>
                   {project.competitionHistory.map((row) => (
-                    <tr key={`${row.event}-${row.year}`} className="border-t border-border/80 transition-colors duration-150 hover:bg-surface/30">
-                      <td className="px-5 py-4 font-display font-bold text-foreground">{row.event}</td>
+                    <tr
+                      key={`${row.event}-${row.year}`}
+                      className="border-t border-border/80 transition-colors duration-150 hover:bg-surface/30"
+                    >
+                      <td className="px-5 py-4 font-display font-bold text-foreground">
+                        {row.event}
+                      </td>
                       <td className="px-5 py-4 text-muted-foreground">{row.venue}</td>
                       <td className="px-5 py-4 text-muted-foreground">{row.year}</td>
                       <td className="px-5 py-4 text-accent font-semibold">{row.result}</td>
@@ -236,9 +240,7 @@ function ProjectDetail() {
               </table>
             </div>
           ) : (
-            <EmptyState>
-              Competition history for this robot will be published here.
-            </EmptyState>
+            <EmptyState>Competition history for this robot will be published here.</EmptyState>
           )}
         </div>
       </Section>
@@ -274,7 +276,9 @@ function ProjectDetail() {
           {project.videos.map((video, i) => (
             <Reveal key={video.title} delay={i * 0.06} variant="spring">
               <div className="tech-card grid aspect-16/9 place-items-center relative overflow-hidden">
-                <span className="absolute top-2 right-3 font-mono text-[8px] text-muted-foreground/30">// SYS.PLAY</span>
+                <span className="absolute top-2 right-3 font-mono text-[8px] text-muted-foreground/30">
+                  // SYS.PLAY
+                </span>
                 <div className="flex flex-col items-center gap-3 px-6 text-center">
                   <PlayCircle className="h-7 w-7 text-accent" aria-hidden="true" />
                   <p className="font-display text-sm font-bold text-foreground">{video.title}</p>
@@ -300,7 +304,9 @@ function ProjectDetail() {
                   className="tech-card group flex items-center justify-between gap-4 p-6"
                 >
                   <span className="min-w-0">
-                    <span className="font-mono text-[0.625rem] tracking-[0.2em] text-accent uppercase block">{other.category}</span>
+                    <span className="font-mono text-[0.625rem] tracking-[0.2em] text-accent uppercase block">
+                      {other.category}
+                    </span>
                     <span className="mt-2 block truncate font-display text-lg font-bold text-foreground group-hover:text-accent transition-colors">
                       {other.name}
                     </span>

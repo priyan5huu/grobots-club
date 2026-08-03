@@ -79,7 +79,9 @@ export function MemberCard({ member, delay = 0 }: { member: Member; delay?: numb
             </p>
           ) : null}
           {member.bio ? (
-            <p className="mt-2.5 text-xs leading-relaxed text-muted-foreground line-clamp-3">{member.bio}</p>
+            <p className="mt-2.5 text-xs leading-relaxed text-muted-foreground line-clamp-3">
+              {member.bio}
+            </p>
           ) : null}
 
           <div className="mt-auto pt-4 h-px w-full bg-linear-to-r from-transparent via-border to-transparent opacity-40" />
@@ -88,4 +90,3 @@ export function MemberCard({ member, delay = 0 }: { member: Member; delay?: numb
     </Reveal>
   );
 }
-

@@ -30,7 +30,7 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-300 ease-out",
+        "fixed inset-x-0 top-0 z-40 transition-[background-color,border-color,backdrop-filter] duration-300 ease-out",
         scrolled
           ? "border-b border-border/80 bg-background/80 backdrop-blur-xl"
           : "border-b border-transparent bg-transparent",
@@ -38,10 +38,10 @@ export function Navbar() {
     >
       {/* Decorative top thin loading-like tech line */}
       <div className="h-[2px] w-full bg-linear-to-r from-transparent via-accent/40 to-transparent" />
-      
+
       <nav
         aria-label="Primary"
-        className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between gap-4 px-5 sm:px-8"
+        className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between gap-4 px-6 sm:px-8"
       >
         <Link
           to="/"
@@ -54,7 +54,10 @@ export function Navbar() {
               alt={`${club.short} club logo`}
               width={42}
               height={42}
-              className="h-10 w-10 shrink-0 rounded-full bg-foreground/95 object-cover ring-1 ring-border group-hover:scale-105 transition-transform duration-300"
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              className="h-10 w-10 shrink-0 rounded-full bg-foreground/95 object-contain ring-1 ring-border group-hover:scale-105 transition-transform duration-300"
             />
             <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-success border-2 border-background animate-pulse" />
           </div>
@@ -142,4 +145,3 @@ export function Navbar() {
     </header>
   );
 }
-

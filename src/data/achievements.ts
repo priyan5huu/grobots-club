@@ -20,14 +20,13 @@ export type Achievement = {
   position: string;
   description: string;
   image: string;
-  logo: string;
+  logo?: string;
 };
 
 export type TimelineEntry = {
   year: string;
   competition: string;
   achievement: string;
-  image: string;
 };
 
 export type GalleryImage = {
@@ -74,17 +73,14 @@ export const nationalAchievements: Achievement[] = [
     description:
       "National champions in the 30 kg robowar category at one of India's largest tech festivals.",
     image: "/achievements/IIT kanpur 2026.jpeg",
-    logo: "/achievements/logo-02.png",
   },
   {
     event: "Technex '26",
     venue: "IIT BHU — Varanasi",
     year: "March 2026",
     position: "1st Robowar (8 kg) · 1st Drone · 2nd LFR",
-    description:
-      "Triple podium finish across robowar, drone and line-following robot events.",
+    description: "Triple podium finish across robowar, drone and line-following robot events.",
     image: "/achievements/IIT bHU 2.jpeg",
-    logo: "/achievements/logo-03.png",
   },
   {
     event: "Fiesta '26",
@@ -93,7 +89,6 @@ export const nationalAchievements: Achievement[] = [
     position: "1st Robosoccer · 1st Runner-up Robosumo",
     description: "Wins in robosoccer and a runner-up finish in robosumo.",
     image: "/achievements/srmu.jpg",
-    logo: "/achievements/logo-04.png",
   },
   {
     event: "GANTAVYA '26",
@@ -101,8 +96,7 @@ export const nationalAchievements: Achievement[] = [
     year: "February 2026",
     position: "1st — Robowar (15 kg)",
     description: "Champions in the 15 kg robowar at our own flagship technical festival.",
-    image: "/public/achievements/gantavya26.jpeg",
-    logo: "/achievements/logo-05.png",
+    image: "/achievements/gantavya26.jpeg",
   },
   {
     event: "Nimbus '26",
@@ -111,7 +105,6 @@ export const nationalAchievements: Achievement[] = [
     position: "1st — Robowar (15 kg)",
     description: "First place in the 15 kg robowar arena.",
     image: "/achievements/NIMBUS 2026.jpeg",
-    logo: "/achievements/logo-06.png",
   },
   {
     event: "Prometeo '26",
@@ -119,8 +112,7 @@ export const nationalAchievements: Achievement[] = [
     year: "2026",
     position: "1st — Robowar (30 kg)",
     description: "Heavyweight 30 kg robowar champions.",
-    image: "public/achievements/iit jodhpur 2026.jpeg",
-    logo: "/achievements/logo-07.png",
+    image: "/public/achievements/iit jodhpur 2026.jpeg",
   },
   {
     event: "Concetto '25",
@@ -128,8 +120,7 @@ export const nationalAchievements: Achievement[] = [
     year: "October 2025",
     position: "1st Runner-up — Robowar (15 kg & 8 kg)",
     description: "Runner-up in both the 15 kg and 8 kg robowar categories.",
-    image: "/public/achievements/Concetto '25 IIT (ISM) Dhanbad.jpeg",
-    logo: "/achievements/logo-10.png",
+    image: "/achievements/Concetto '25 IIT (ISM) Dhanbad.jpeg",
   },
   {
     event: "Infotsav '25",
@@ -138,7 +129,6 @@ export const nationalAchievements: Achievement[] = [
     position: "1st Robowar (8 kg) · 2nd Runner-up Drone",
     description: "Champions in the 8 kg robowar with a podium finish in the drone event.",
     image: "/achievements/IIITM Gwalior.jpg",
-    logo: "/achievements/logo-11.png",
   },
   {
     event: "Technoxian World Cup '25",
@@ -148,68 +138,73 @@ export const nationalAchievements: Achievement[] = [
     description:
       "Double runner-up finish at the Technoxian World Cup, one of the world's largest robotics championships.",
     image: "/achievements/technoxian world cup.png",
-    logo: "/achievements/logo-12.png",
   },
 ];
 
 export const timeline: TimelineEntry[] = [
   {
-    year: "August 2025",
-    competition: "Technoxian World Cup '25 — Noida",
-    achievement: "1st Runner-up in Robowar (30 kg) and Robosumo (8 kg)",
-    image: "/achievements/technoxian world cup.png",
+    year: "2025",
+    competition: "Technoxian World Cup, Noida",
+    achievement: "1st Runner-up - Robowar (30kg) and Robosumo (8kg)",
   },
   {
-    year: "October 2025",
-    competition: "Infotsav '25 — IIITM Gwalior",
-    achievement: "1st in Robowar (8 kg), 2nd Runner-up in Drone",
-    image: "/achievements/timeline-02.jpg",
+    year: "2025",
+    competition: "Infotsav, IIITM Gwalior",
+    achievement: "1st Place - Robowar (8kg), 2nd Runner-up - Drone",
   },
   {
-    year: "October 2025",
-    competition: "Concetto '25 — IIT (ISM) Dhanbad",
-    achievement: "1st Runner-up in Robowar (15 kg) and Robowar (8 kg)",
-    image: "/achievements/timeline-03.jpg",
-  },
-  
-  {
-    year: "February 2026",
-    competition: "Nimbus '26 — NIT Hamirpur",
-    achievement: "1st in Robowar (15 kg)",
-    image: "/achievements/timeline-06.jpg",
+    year: "2025",
+    competition: "Concetto, ISM Dhanbad",
+    achievement: "1st Runner-up - Robowar (15kg) and Robowar (8kg)",
   },
   {
-    year: "February 2026",
-    competition: "Fiesta '26 — Integral University, Lucknow",
-    achievement: "1st in Robosoccer, 1st Runner-up in Robosumo",
-    image: "/achievements/timeline-07.jpg",
+    year: "2025",
+    competition: "Botfiesta, MUIT Lucknow",
+    achievement:
+      "1st Place - Drone, 1st Place - Line Follower Robot (LFR), 1st Runner-up - Roborace",
   },
   {
-    year: "February 2026",
-    competition: "GANTAVYA '26 — SRMCEM, Lucknow",
-    achievement: "1st in Robowar (15 kg)",
-    image: "/achievements/gantavya26.jpeg",
-  },
-  {
-    year: "March 2026",
-    competition: "Technex '26 — IIT BHU, Varanasi",
-    achievement: "1st in Robowar (8 kg), 1st in Drone, 2nd in LFR",
-    image: "/achievements/timeline-09.jpg",
-  },
-  {
-    year: "March 2026",
-    competition: "Techkriti '26 — IIT Kanpur",
-    achievement: "1st in Robowar (30 kg)",
-    image: "/achievements/timeline-10.jpg",
+    year: "2025",
+    competition: "Sphinx, MNIT Jaipur",
+    achievement: "2nd Runner-up - Robowar (8kg)",
   },
   {
     year: "2026",
-    competition: "Prometeo '26 — IIT Jodhpur",
-    achievement: "1st in Robowar (30 kg)",
-    image: "/achievements/timeline-11.jpg",
+    competition: "Prometeo, IIT Jodhpur",
+    achievement: "1st Place - Robowar (30kg)",
+  },
+  {
+    year: "2026",
+    competition: "Fiesta, Integral University Lucknow",
+    achievement: "1st Place - Robosoccer, 1st Runner-up - Robosumo",
+  },
+  {
+    year: "2026",
+    competition: "Gantavya, SRMCEM Lucknow",
+    achievement: "1st Place - Robowar (15kg)",
+  },
+  {
+    year: "2026",
+    competition: "Technex, IIT BHU Varanasi",
+    achievement:
+      "1st Place - Robowar (8kg), 1st Place - Drone, 2nd Place - Line Follower Robot (LFR)",
+  },
+  {
+    year: "2026",
+    competition: "Techkriti, IIT Kanpur",
+    achievement: "1st Place - Robowar (15kg)",
+  },
+  {
+    year: "2026",
+    competition: "Xenium, LPCPS Lucknow",
+    achievement: "1st Place - Roborace, 3rd Place - Roborace",
+  },
+  {
+    year: "2026",
+    competition: "Nimbus, NIT Hamirpur",
+    achievement: "1st Place - Robowar (15kg)",
   },
 ];
-
 
 export const galleryImages: GalleryImage[] = [
   {
@@ -293,13 +288,13 @@ export const galleryImages: GalleryImage[] = [
     orientation: "landscape",
   },
   {
-    src: "/achievements/cognizance.jpg",
-    alt: "Cognizance Event Presentation",
+    src: "/achievements/competition-gallery-09.jpg",
+    alt: "Competition presentation moment",
     orientation: "landscape",
   },
   {
-    src: "/achievements/cognizance02.jpg",
-    alt: "Cognizance Technical Demonstration",
+    src: "/achievements/competition-gallery-08.jpg",
+    alt: "Technical demonstration moment",
     orientation: "landscape",
   },
   {
@@ -333,18 +328,18 @@ export const hallOfFame: HallOfFameEntry[] = [
     title: "Robowar 30 kg Champions — Techkriti '26",
     year: "IIT Kanpur",
     description: "First place in the heavyweight robowar category.",
-    image: "/achievements/achievement-02.jpg",
+    image: "public/achievements/IIT kanpur 2026.jpeg",
   },
   {
     title: "Triple Podium — Technex '26",
     year: "IIT BHU",
     description: "1st in Robowar (8 kg), 1st in Drone and 2nd in LFR.",
-    image: "/achievements/achievement-03.jpg",
+    image: "public/achievements/BHU 2.jpeg",
   },
   {
     title: "Technoxian World Cup '25",
     year: "Noida",
     description: "1st Runner-up in Robowar (30 kg) and Robosumo (8 kg).",
-    image: "/achievements/achievement-12.jpg",
+    image: "public/achievements/technoxian world cup.jpg",
   },
 ];

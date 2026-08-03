@@ -35,8 +35,8 @@ export const Route = createFileRoute("/gantavya")({
       { property: "og:title", content: "GANTAVYA — Where Innovation Meets Competition" },
       {
         property: "og:description",
-            content:
-              "Autonomous, Drone Challenge, Robowars, Soccer, Roborace and Robosumo — a celebration of robotics competition at SRMCEM, Lucknow.",
+        content:
+          "Autonomous, Drone Challenge, Robowars, Soccer, Roborace and Robosumo — a celebration of robotics competition at SRMCEM, Lucknow.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -110,14 +110,27 @@ const reasons = [
 ];
 
 const gallery = [
-  { src: "/gantavya/robowars.jpg", alt: "Combat robots facing off in the GANTAVYA arena", label: "Competition Arena", className: "col-span-2 row-span-2" },
-  { src: "/gantavya/autonomous.jpg", alt: "Autonomous robot navigating the arena", label: "Autonomous" },
+  {
+    src: "/gantavya/robowars.jpg",
+    alt: "Combat robots facing off in the GANTAVYA arena",
+    label: "Competition Arena",
+    className: "col-span-2 row-span-2",
+  },
+  {
+    src: "/gantavya/autonomous.jpg",
+    alt: "Autonomous robot navigating the arena",
+    label: "Autonomous",
+  },
   { src: "/gantavya/drone.jpg", alt: "Drone challenge in action", label: "Drone Challenge" },
   { src: "/gantavya/roborace.jpg", alt: "Roborace action shot", label: "Roborace" },
   { src: "/gantavya/soccer.jpg", alt: "Robo Soccer match", label: "Soccer" },
   { src: "/gantavya/robosumo.jpg", alt: "Robosumo match", label: "Robosumo" },
   { src: lab1, alt: "Technical session in progress", label: "Technical Sessions" },
-  { src: "/gantavya/gantavya price distribution.jpg", alt: "Winners on stage during prize distribution", label: "Prize Distribution" },
+  {
+    src: "/gantavya/gantavya price distribution.jpg",
+    alt: "Winners on stage during prize distribution",
+    label: "Prize Distribution",
+  },
 ];
 
 // timeline removed per content update — replaced by photo moments in the gallery
@@ -141,11 +154,14 @@ function Gantavya() {
           aria-hidden="true"
           width={1920}
           height={1088}
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-30 filter saturate-[0.8] contrast-[1.05]"
         />
         <div className="hero-glow absolute inset-0 -z-10" aria-hidden="true" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-56 bg-linear-to-t from-background to-transparent" />
-        <div className="mx-auto w-full max-w-5xl text-center relative">
+        <div className="mx-auto w-full max-w-6xl text-center relative">
           <Reveal variant="spring">
             <div className="mx-auto mb-6 flex w-fit items-center gap-2 rounded-full border border-accent/30 bg-background/90 px-3 py-1 text-[0.625rem] font-mono tracking-widest text-accent uppercase backdrop-blur-xs">
               <span className="h-1.5 w-1.5 rounded-full bg-success animate-pulse" />
@@ -157,29 +173,28 @@ function Gantavya() {
             <p className="mt-6 font-mono text-[0.6875rem] font-bold tracking-[0.3em] text-accent uppercase sm:text-xs">
               WHERE INNOVATION MEETS COMPETITION
             </p>
-            <p className="mx-auto mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base px-2">
-              GANTAVYA is the flagship annual technical festival of Shri Ramswaroop Memorial
-              College of Engineering and Management (SRMCEM), bringing together students,
-              innovators and robotics enthusiasts from across India to compete, build, and celebrate engineering excellence.
+            <p className="mx-auto mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base px-6">
+              GANTAVYA is the flagship annual technical festival of Shri Ramswaroop Memorial College
+              of Engineering and Management (SRMCEM), bringing together students, innovators and
+              robotics enthusiasts from across India to compete, build, and celebrate engineering
+              excellence.
             </p>
             <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <a
-                href="#events"
-                className={btnPrimary}
-              >
+              <a href="#events" className={btnPrimary}>
                 Explore Events <ArrowRight className="h-4 w-4" />
               </a>
-              <a
-                href="#gallery"
-                className={btnSecondary}
-              >
+              <a href="#gallery" className={btnSecondary}>
                 View Gallery
               </a>
             </div>
           </Reveal>
-          
-          <span className="hidden md:block absolute -top-8 -left-8 font-mono text-[10px] text-muted-foreground/20 select-none">[SYS.FST.INIT]</span>
-          <span className="hidden md:block absolute -top-8 -right-8 font-mono text-[10px] text-muted-foreground/20 select-none">[LOC.SRMCEM.LKO]</span>
+
+          <span className="hidden md:block absolute -top-8 -left-8 font-mono text-[10px] text-muted-foreground/20 select-none">
+            [SYS.FST.INIT]
+          </span>
+          <span className="hidden md:block absolute -top-8 -right-8 font-mono text-[10px] text-muted-foreground/20 select-none">
+            [LOC.SRMCEM.LKO]
+          </span>
         </div>
       </section>
 
@@ -187,13 +202,17 @@ function Gantavya() {
       <Section className="border-y border-border">
         <div className="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
           <SectionHeading eyebrow="About GANTAVYA" title="More Than a Technical Fest" />
-          <Reveal delay={0.1} className="space-y-5 text-sm leading-relaxed text-muted-foreground sm:text-base" variant="heavy">
+          <Reveal
+            delay={0.1}
+            className="space-y-5 text-sm leading-relaxed text-muted-foreground sm:text-base"
+            variant="heavy"
+          >
             <p>
-              Held over multiple exciting days, GANTAVYA provides a platform for students
-              from SRMCEM and institutions across the country to compete, innovate and showcase
-              their technical talent. Beyond robotics competitions, the festival encourages
-              collaboration, creativity and the exchange of ideas through workshops, technical
-              activities and research-oriented events.
+              Held over multiple exciting days, GANTAVYA provides a platform for students from
+              SRMCEM and institutions across the country to compete, innovate and showcase their
+              technical talent. Beyond robotics competitions, the festival encourages collaboration,
+              creativity and the exchange of ideas through workshops, technical activities and
+              research-oriented events.
             </p>
             <p>
               The festival also supports academic excellence by hosting international conferences
@@ -223,13 +242,16 @@ function Gantavya() {
                       loading="lazy"
                       width={1280}
                       height={960}
+                      decoding="async"
                       className="h-full w-full object-cover opacity-80 transition-all duration-700 group-hover:scale-[1.04]"
                     />
                     <div className="absolute inset-0 bg-linear-to-t from-background/90 via-background/10 to-transparent" />
                     <span className="absolute bottom-4 left-5 inline-flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-background/90 text-accent backdrop-blur-sm">
                       <event.icon className="h-4.5 w-4.5" aria-hidden="true" />
                     </span>
-                    <span className="absolute top-3 right-3 tech-badge bg-background/80 backdrop-blur-xs">ARENA.0{i+1}</span>
+                    <span className="absolute top-3 right-3 tech-badge bg-background/80 backdrop-blur-xs">
+                      ARENA.0{i + 1}
+                    </span>
                   </div>
                   <div className="p-6">
                     <h3 className="font-display text-lg font-bold tracking-tight text-foreground transition-colors duration-300 group-hover:text-accent">
@@ -283,8 +305,13 @@ function Gantavya() {
         />
         <div className="mt-14 grid grid-cols-2 gap-4 md:grid-cols-5">
           {stats.map((stat, i) => (
-            <div key={stat.label} className="tech-card px-5 py-8 text-center relative overflow-hidden flex flex-col justify-between">
-              <span className="absolute top-2 right-2 font-mono text-[8px] text-muted-foreground/25">#0{i+1}</span>
+            <div
+              key={stat.label}
+              className="tech-card px-5 py-8 text-center relative overflow-hidden flex flex-col justify-between"
+            >
+              <span className="absolute top-2 right-2 font-mono text-[8px] text-muted-foreground/25">
+                #0{i + 1}
+              </span>
               <div>
                 <p className="text-gradient font-display text-4xl font-extrabold tracking-tight sm:text-5xl leading-none">
                   <Counter value={stat.value} suffix={stat.suffix} />
@@ -302,28 +329,30 @@ function Gantavya() {
       {/* CTA */}
       <Section className="border-t border-border">
         <div className="absolute inset-0 -z-30 bg-background/90" />
-        <Reveal className="mx-auto max-w-3xl text-center tech-card px-6 py-16 sm:px-12 sm:py-20 overflow-hidden" variant="spring">
+        <Reveal
+          className="mx-auto max-w-3xl text-center tech-card px-6 py-16 sm:px-12 sm:py-20 overflow-hidden"
+          variant="spring"
+        >
           {/* Cyber accents */}
-          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">[GNT.SYS.FST]</span>
-          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">[2026.REG]</span>
+          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">
+            [GNT.SYS.FST]
+          </span>
+          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">
+            [2026.REG]
+          </span>
 
           <div className="flex items-center justify-center gap-2 mb-4 font-mono text-[0.625rem] tracking-[0.25em] text-accent uppercase justify-center">
             <span className="text-accent/60">//</span>
             <span>Registration Portal</span>
           </div>
 
-          <h2 className={cn("mt-4 text-foreground", ctaHeading)}>
-            Ready to Take the Challenge?
-          </h2>
+          <h2 className={cn("mt-4 text-foreground", ctaHeading)}>Ready to Take the Challenge?</h2>
           <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
             Experience the excitement of robotics, innovation and competition at GANTAVYA. Join us
             and become part of one of SRMCEM's most anticipated technical events.
           </p>
           <div className={actionRow}>
-            <a
-              href={`mailto:${club.email}?subject=GANTAVYA%20Registration`}
-              className={btnPrimary}
-            >
+            <a href={`mailto:${club.email}?subject=GANTAVYA%20Registration`} className={btnPrimary}>
               Register Now <ArrowRight className="h-4 w-4" />
             </a>
             <a

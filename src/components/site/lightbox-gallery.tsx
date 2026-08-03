@@ -44,11 +44,6 @@ export function LightboxGallery({ items }: { items: GalleryItem[] }) {
                 className="h-full rounded-none border-0"
                 overlay={false}
               />
-              <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-background via-background/60 to-transparent p-4 pt-10">
-                <span className="font-display text-xs tracking-[0.18em] uppercase sm:text-sm">
-                  {item.label}
-                </span>
-              </span>
             </button>
           </Reveal>
         ))}
@@ -88,9 +83,6 @@ export function LightboxGallery({ items }: { items: GalleryItem[] }) {
                 alt={active.alt}
                 className="max-h-[75dvh] w-full rounded-2xl border border-border object-contain"
               />
-              <figcaption className="mt-4 text-center text-xs tracking-[0.2em] text-muted-foreground uppercase">
-                {active.label}
-              </figcaption>
             </motion.figure>
           </motion.div>
         ) : null}

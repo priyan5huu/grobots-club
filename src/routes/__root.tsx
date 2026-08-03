@@ -12,6 +12,7 @@ import { type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { Navbar } from "../components/site/navbar";
 import { Footer } from "../components/site/footer";
+import { CustomCursor } from "../components/site/custom-cursor";
 
 function NotFoundComponent() {
   return (
@@ -128,6 +129,7 @@ function RootComponent() {
       >
         Skip to content
       </a>
+      <CustomCursor />
       <Navbar />
       <main id="main">
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
@@ -137,4 +139,3 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
-

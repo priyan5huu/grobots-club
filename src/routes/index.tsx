@@ -1,31 +1,17 @@
 import { cn } from "@/lib/utils";
 import { btnPrimary, btnSecondary, actionRow, ctaHeading } from "@/components/site/actions";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  Award,
-  Bot,
-  Cpu,
-  Trophy,
-  Users,
-  Wrench,
-  Zap,
-} from "lucide-react";
+import { ArrowRight, Award, Bot, Cpu, Trophy, Users, Wrench, Zap } from "lucide-react";
 
 import heroBg from "@/assets/hero-bg.jpg";
 import lab1 from "@/assets/lab-1.jpg";
-import lab2 from "@/assets/lab-2.jpg";
-import robowars from "@/assets/robowars.jpg";
+
+import roborace from "@/assets/event-roborace.jpg";
 import drone from "@/assets/drone.jpg";
 import gantavyaHero from "@/assets/gantavya-hero.jpg";
 const LOGO_SRC = "/logo/grobots-logo.png";
 import { FeatureCard, GalleryGrid } from "@/components/site/cards";
-import {
-  Counter,
-  PageTransition,
-  Reveal,
-  TextReveal,
-} from "@/components/site/motion-primitives";
+import { Counter, PageTransition, Reveal, TextReveal } from "@/components/site/motion-primitives";
 import { Section, SectionHeading, Stat, StatBlock } from "@/components/site/section";
 import { ProjectPreviewCard } from "@/components/site/project-parts";
 import { club, faculty, mentors, chairpersons } from "@/data/club";
@@ -57,13 +43,27 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-
-
 const reasons = [
-  { icon: Wrench, title: "Hands-On Engineering", text: "Move from theory to hardware with real builds, tools and lab access." },
-  { icon: Trophy, title: "National Exposure", text: "Represent SRMCEM at prestigious robotics competitions across India." },
-  { icon: Users, title: "Strong Community", text: "Work alongside mentors, seniors and faculty coordinators who back you." },
-  { icon: Cpu, title: "Multi-Domain Skills", text: "Embedded systems, automation, AI, mechanical design and fabrication." },
+  {
+    icon: Wrench,
+    title: "Hands-On Engineering",
+    text: "Move from theory to hardware with real builds, tools and lab access.",
+  },
+  {
+    icon: Trophy,
+    title: "National Exposure",
+    text: "Represent SRMCEM at prestigious robotics competitions across India.",
+  },
+  {
+    icon: Users,
+    title: "Strong Community",
+    text: "Work alongside mentors, seniors and faculty coordinators who back you.",
+  },
+  {
+    icon: Cpu,
+    title: "Multi-Domain Skills",
+    text: "Embedded systems, automation, AI, mechanical design and fabrication.",
+  },
 ];
 
 function Home() {
@@ -77,13 +77,16 @@ function Home() {
           aria-hidden="true"
           width={1920}
           height={1088}
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-35 filter saturate-[0.85] contrast-[1.05]"
         />
         <div className="hero-glow absolute inset-0 -z-10" aria-hidden="true" />
         <div className="grid-pattern absolute inset-0 -z-10" aria-hidden="true" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-44 bg-linear-to-t from-background to-transparent" />
 
-        <div className="mx-auto w-full max-w-5xl text-center relative">
+        <div className="mx-auto w-full max-w-6xl text-center relative">
           {/* Subtle Cyber Status Badge */}
           <Reveal y={-10} variant="spring">
             <div className="mx-auto mb-6 flex w-fit items-center gap-2 rounded-full border border-accent/30 bg-background/90 px-3 py-1 text-[0.625rem] font-mono tracking-widest text-accent uppercase backdrop-blur-xs">
@@ -99,9 +102,14 @@ function Home() {
                 alt="Grobots logo"
                 width={140}
                 height={140}
-                className="mx-auto h-24 w-24 rounded-full bg-foreground/95 object-cover ring-2 ring-accent/30 shadow-glow sm:h-28 sm:w-28"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
+                className="mx-auto h-24 w-24 rounded-full bg-foreground/95 object-contain ring-2 ring-accent/30 shadow-glow sm:h-28 sm:w-28"
               />
-              <span className="absolute top-0 right-0 font-mono text-[9px] text-accent/50 select-none">[0x53]</span>
+              <span className="absolute top-0 right-0 font-mono text-[9px] text-accent/50 select-none">
+                [0x53]
+              </span>
             </div>
           </Reveal>
 
@@ -116,18 +124,16 @@ function Home() {
           </Reveal>
 
           <Reveal delay={0.6} variant="heavy">
-            <p className="mx-auto mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base px-2">
+            <p className="mx-auto mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base px-6">
               Grobots is the official Robotics Club of Shri Ramswaroop Memorial College of
-              Engineering and Management, Lucknow. We empower students to bridge the gap between academic theory and high-performance engineering builds.
+              Engineering and Management, Lucknow. We empower students to bridge the gap between
+              academic theory and high-performance engineering builds.
             </p>
           </Reveal>
 
           <Reveal delay={0.72} variant="spring">
             <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                to="/about"
-                className={btnPrimary}
-              >
+              <Link to="/about" className={btnPrimary}>
                 Explore Club <ArrowRight className="h-4 w-4" />
               </Link>
               <a
@@ -138,10 +144,14 @@ function Home() {
               </a>
             </div>
           </Reveal>
-          
+
           {/* Decorative tech crosshairs for hero bounds */}
-          <span className="hidden md:block absolute -top-8 -left-8 font-mono text-[10px] text-muted-foreground/20 select-none">[SYS.INIT]</span>
-          <span className="hidden md:block absolute -top-8 -right-8 font-mono text-[10px] text-muted-foreground/20 select-none">[LOC.26.89]</span>
+          <span className="hidden md:block absolute -top-8 -left-8 font-mono text-[10px] text-muted-foreground/20 select-none">
+            [SYS.INIT]
+          </span>
+          <span className="hidden md:block absolute -top-8 -right-8 font-mono text-[10px] text-muted-foreground/20 select-none">
+            [LOC.26.89]
+          </span>
         </div>
       </section>
 
@@ -155,10 +165,9 @@ function Home() {
             />
             <Reveal delay={0.1}>
               <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
-                The club organizes workshops, technical sessions and robotics competitions
-                while representing SRMCEM at prestigious national-level competitions across
-                India. Grobots also organizes the National-Level Robotics Events during
-                Gantavya.
+                The club organizes workshops, technical sessions and robotics competitions while
+                representing SRMCEM at prestigious national-level competitions across India. Grobots
+                also organizes the National-Level Robotics Events during Gantavya.
               </p>
               <Link
                 to="/about"
@@ -176,6 +185,7 @@ function Home() {
                 loading="lazy"
                 width={1280}
                 height={960}
+                decoding="async"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -192,10 +202,18 @@ function Home() {
         />
         <div className="mt-14">
           <StatBlock>
-            <Stat label="National Competitions"><Counter value={12} /></Stat>
-            <Stat label="Podium Finishes"><Counter value={21} /></Stat>
-            <Stat label="First Place Titles"><Counter value={11} /></Stat>
-            <Stat label="Core Team Members"><Counter value={coreTeamCount} /></Stat>
+            <Stat label="National Competitions">
+              <Counter value={12} />
+            </Stat>
+            <Stat label="Podium Finishes">
+              <Counter value={21} />
+            </Stat>
+            <Stat label="First Place Titles">
+              <Counter value={11} />
+            </Stat>
+            <Stat label="Core Team Members">
+              <Counter value={coreTeamCount} />
+            </Stat>
           </StatBlock>
         </div>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
@@ -270,8 +288,8 @@ function Home() {
         <div className="mt-14">
           <GalleryGrid
             images={[
-              { src: lab2, alt: "Close-up of circuit board soldering work" },
-              { src: robowars, alt: "Two combat robots facing off in an arena" },
+              { src: lab1, alt: "Close-up of circuit board soldering work" },
+              { src: roborace, alt: "Two combat robots facing off in an arena" },
               { src: drone, alt: "Quadcopter drone hovering in an indoor arena" },
             ]}
           />
@@ -287,14 +305,22 @@ function Home() {
           loading="lazy"
           width={1920}
           height={1088}
+          decoding="async"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-15 filter saturate-[0.8]"
         />
         <div className="hero-glow absolute inset-0 -z-10" aria-hidden="true" />
-        
-        <Reveal className="mx-auto max-w-3xl text-center tech-card px-6 py-16 sm:px-12 sm:py-20 overflow-hidden" variant="spring">
+
+        <Reveal
+          className="mx-auto max-w-3xl text-center tech-card px-6 py-16 sm:px-12 sm:py-20 overflow-hidden"
+          variant="spring"
+        >
           {/* Cyber accents inside CTA block */}
-          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">[G.DEPT.INIT]</span>
-          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">[2026.SYS]</span>
+          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">
+            [G.DEPT.INIT]
+          </span>
+          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">
+            [2026.SYS]
+          </span>
 
           <div className="flex items-center justify-center gap-2 mb-4 font-mono text-[0.625rem] tracking-[0.25em] text-accent uppercase justify-center">
             <span className="text-accent/60">//</span>
@@ -305,8 +331,8 @@ function Home() {
             Ready to build something that moves?
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Recruitment, workshops and event announcements go out through our channels.
-            Reach out and we will get you into the lab.
+            Recruitment, workshops and event announcements go out through our channels. Reach out
+            and we will get you into the lab.
           </p>
           <div className={actionRow}>
             <a
@@ -317,10 +343,7 @@ function Home() {
             >
               Join Our Lab <ArrowRight className="h-4 w-4" />
             </a>
-            <Link
-              to="/gantavya"
-              className={btnSecondary}
-            >
+            <Link to="/gantavya" className={btnSecondary}>
               Explore GANTAVYA
             </Link>
           </div>

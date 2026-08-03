@@ -54,7 +54,8 @@
   --shadow-sm: 0 2px 8px -2px oklch(0 0 0 / 0.5);
   --shadow-md: 0 12px 28px -12px oklch(0 0 0 / 0.65);
   --shadow-lg: 0 28px 64px -28px oklch(0 0 0 / 0.75);
-  --shadow-glow: 0 0 0 1px color-mix(in oklab, var(--primary) 30%, transparent),
+  --shadow-glow:
+    0 0 0 1px color-mix(in oklab, var(--primary) 30%, transparent),
     0 20px 50px -22px color-mix(in oklab, var(--primary) 42%, transparent);
   --shadow-glow-violet:
     0 0 0 1px color-mix(in oklab, var(--violet) 34%, transparent),
@@ -108,7 +109,8 @@
   --space-12: 6rem;
   --space-16: 8rem;
 
-  --gradient-hero: radial-gradient(
+  --gradient-hero:
+    radial-gradient(
       110% 85% at 50% -10%,
       color-mix(in oklab, var(--primary) 30%, transparent) 0%,
       transparent 62%
@@ -142,7 +144,8 @@
     var(--violet) 55%,
     var(--magenta) 100%
   );
-  --gradient-ambient: radial-gradient(
+  --gradient-ambient:
+    radial-gradient(
       120% 70% at 50% 0%,
       color-mix(in oklab, var(--primary) 12%, transparent) 0%,
       transparent 60%
@@ -154,7 +157,6 @@
     );
 }
 
-
 .dark {
   color-scheme: dark;
 }
@@ -162,6 +164,25 @@
 @layer base {
   * {
     border-color: var(--color-border);
+  }
+
+  img,
+  picture img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center center;
+    user-select: none;
+    vertical-align: middle;
+    image-rendering: auto;
+  }
+
+  svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
   }
 
   html {
@@ -210,7 +231,6 @@
     text-wrap: pretty;
   }
 
-
   ::selection {
     background: color-mix(in oklab, var(--violet) 42%, transparent);
   }
@@ -251,6 +271,24 @@
     linear-gradient(to bottom, oklch(1 0 0 / 0.035) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: radial-gradient(75% 65% at 50% 40%, black, transparent);
+}
+
+@utility image-container {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+@utility image-cover {
+  object-fit: cover;
+  object-position: center center;
+}
+
+@utility image-contain {
+  object-fit: contain;
+  object-position: center center;
 }
 
 @utility rule-line {
@@ -373,4 +411,3 @@
     filter: saturate(1.12) brightness(1.05);
   }
 }
-

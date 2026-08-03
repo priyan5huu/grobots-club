@@ -18,7 +18,7 @@ import {
 
 import heroBg from "@/assets/hero-bg.jpg";
 import lab1 from "@/assets/lab-1.jpg";
-import lab2 from "@/assets/lab-2.jpg";
+
 import gantavyaHero from "@/assets/gantavya-hero.jpg";
 import { FeatureCard } from "@/components/site/cards";
 import { PageTransition, Reveal } from "@/components/site/motion-primitives";
@@ -119,6 +119,9 @@ function About() {
           aria-hidden="true"
           width={1920}
           height={1088}
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-35 filter saturate-[0.8]"
         />
         <div
@@ -139,13 +142,15 @@ function About() {
             </p>
             <p className="mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
               Grobots is the official Robotics Club of Shri Ramswaroop Memorial College of
-              Engineering and Management (SRMCEM), Lucknow. For over a decade, we have
-              empowered students to step beyond textbook knowledge and create robust, competitive machinery.
+              Engineering and Management (SRMCEM), Lucknow. For over a decade, we have empowered
+              students to step beyond textbook knowledge and create robust, competitive machinery.
             </p>
           </Reveal>
-          
+
           {/* Cyber accents */}
-          <span className="absolute bottom-0 right-0 font-mono text-[9px] text-muted-foreground/30 select-none hidden md:block">SYS.LOC.LKO // 26.892N 81.073E</span>
+          <span className="absolute bottom-0 right-0 font-mono text-[9px] text-muted-foreground/30 select-none hidden md:block">
+            SYS.LOC.LKO // 26.892N 81.073E
+          </span>
         </div>
       </section>
 
@@ -160,6 +165,7 @@ function About() {
                 loading="lazy"
                 width={1280}
                 height={960}
+                decoding="async"
                 className="rounded-xl h-full w-full object-cover"
               />
             </div>
@@ -172,12 +178,14 @@ function About() {
             />
             <Reveal delay={0.1} variant="heavy">
               <p className="mt-8 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                The club gives students the space to design robots, develop real-world
-                engineering projects, join workshops and represent the college at
-                prestigious robotics competitions across India.
+                The club gives students the space to design robots, develop real-world engineering
+                projects, join workshops and represent the college at prestigious robotics
+                competitions across India.
               </p>
               <div className="tech-card mt-8 p-6">
-                <span className="font-mono text-[9px] text-accent/60 tracking-wider font-semibold">// FLAGSHIP PROGRAMME</span>
+                <span className="font-mono text-[9px] text-accent/60 tracking-wider font-semibold">
+                  // FLAGSHIP PROGRAMME
+                </span>
                 <p className="mt-3 text-sm leading-relaxed">
                   Grobots proudly organizes the{" "}
                   <span className="font-semibold text-accent">
@@ -208,9 +216,8 @@ function About() {
               </span>
               <h3 className="mt-6 font-display text-2xl font-bold sm:text-3xl">Vision</h3>
               <p className="mt-5 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                To cultivate innovation, creativity and technical excellence by empowering
-                students to design intelligent robotic systems that solve real-world
-                challenges.
+                To cultivate innovation, creativity and technical excellence by empowering students
+                to design intelligent robotic systems that solve real-world challenges.
               </p>
             </article>
           </Reveal>
@@ -270,7 +277,9 @@ function About() {
           {skillGroups.map((group, i) => (
             <Reveal key={group.title} delay={i * 0.06} className="h-full min-w-0" variant="spring">
               <article className="tech-card h-full min-w-0 p-6 sm:p-7 relative">
-                <span className="absolute top-2 right-3 font-mono text-[8px] text-muted-foreground/30">M.0{i+1}</span>
+                <span className="absolute top-2 right-3 font-mono text-[8px] text-muted-foreground/30">
+                  M.0{i + 1}
+                </span>
                 <div className="flex min-w-0 items-center gap-3">
                   <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-secondary text-accent">
                     <group.icon className="h-5 w-5" aria-hidden="true" />
@@ -306,20 +315,21 @@ function About() {
             />
             <Reveal delay={0.1} variant="heavy">
               <p className="mt-8 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                Beyond competitions, we promote robotics education, research, technical
-                workshops, innovation and collaborative learning while inspiring the next
-                generation of engineers.
+                Beyond competitions, we promote robotics education, research, technical workshops,
+                innovation and collaborative learning while inspiring the next generation of
+                engineers.
               </p>
             </Reveal>
           </div>
           <Reveal delay={0.15} variant="spring">
             <div className="overflow-hidden rounded-2xl border border-border bg-surface/30 p-2">
               <img
-                src={lab2}
+                src={lab1}
                 alt="Precision soldering work on a robot control board"
                 loading="lazy"
                 width={1280}
                 height={960}
+                decoding="async"
                 className="rounded-xl h-full w-full object-cover"
               />
             </div>
@@ -337,25 +347,31 @@ function About() {
           loading="lazy"
           width={1920}
           height={1088}
+          decoding="async"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-15 filter saturate-[0.8]"
         />
         <div className="hero-glow absolute inset-0 -z-10" aria-hidden="true" />
-        <Reveal className="mx-auto max-w-3xl text-center tech-card px-6 py-16 sm:px-12 sm:py-20 overflow-hidden" variant="spring">
+        <Reveal
+          className="mx-auto max-w-3xl text-center tech-card px-6 py-16 sm:px-12 sm:py-20 overflow-hidden"
+          variant="spring"
+        >
           {/* Cyber accents inside CTA block */}
-          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">[G.DEPT.INIT]</span>
-          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">[2026.SYS]</span>
+          <span className="absolute top-3 left-4 font-mono text-[8px] text-muted-foreground/30">
+            [G.DEPT.INIT]
+          </span>
+          <span className="absolute top-3 right-4 font-mono text-[8px] text-muted-foreground/30">
+            [2026.SYS]
+          </span>
 
           <div className="flex items-center justify-center gap-2 mb-4 font-mono text-[0.625rem] tracking-[0.25em] text-accent uppercase justify-center">
             <span className="text-accent/60">//</span>
             <span>Join Grobots</span>
           </div>
 
-          <h2 className={cn("mt-4 text-foreground", ctaHeading)}>
-            Ready to Build the Future?
-          </h2>
+          <h2 className={cn("mt-4 text-foreground", ctaHeading)}>Ready to Build the Future?</h2>
           <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Whether you're a beginner or an experienced builder, Grobots welcomes every
-            curious mind ready to innovate, learn and compete.
+            Whether you're a beginner or an experienced builder, Grobots welcomes every curious mind
+            ready to innovate, learn and compete.
           </p>
           <div className={actionRow}>
             <a
@@ -366,10 +382,7 @@ function About() {
             >
               Join Our Lab <ArrowRight className="h-4 w-4" />
             </a>
-            <Link
-              to="/achievements"
-              className={btnSecondary}
-            >
+            <Link to="/achievements" className={btnSecondary}>
               Explore Achievements
             </Link>
           </div>

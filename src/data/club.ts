@@ -2,8 +2,7 @@ export const club = {
   name: "Grobots",
   short: "Grobots",
   tagline: "Innovate. Build. Compete.",
-  college:
-    "Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow",
+  college: "Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow",
   description:
     "Grobots is the official Robotics Club of Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow. It is a student-driven technical community dedicated to fostering innovation, robotics, and hands-on engineering. The club organizes workshops, technical sessions, and robotics competitions while representing SRMCEM at prestigious national-level competitions across India. Grobots also organizes the National-Level Robotics Events during Gantavya.",
   vision:
@@ -27,7 +26,7 @@ export type Member = {
   bio?: string;
   branch?: string;
   batch?: string;
-  /** Optional headshot, e.g. "/team/priyanshu-choudhary.jpg". Falls back to initials. */
+  /** Optional headshot, e.g. "/team/priyanshu-choudhary.jpeg". Falls back to initials. */
   photo?: string;
   linkedin?: string;
 };
@@ -139,7 +138,6 @@ export const chairpersons: Member[] = [
     name: "Vansh Goel",
     role: "Chairperson",
     branch: "Artificial Intelligence",
-    batch: "2027",
     photo: "/team/vansh-goel.jpg",
   },
   {
@@ -265,4 +263,3 @@ export const coordinators: Member[] = [
     photo: "/team/atharav-singh.jpg",
   },
 ];
-

@@ -62,11 +62,13 @@ export function SectionHeading({
           {description}
         </p>
       ) : null}
-      
+
       {/* Handcrafted tech divider instead of generic gradient rule */}
       <div className={cn("mt-8 flex items-center gap-3", align === "center" && "justify-center")}>
         <span className="h-px w-12 bg-accent/40" />
-        <span className="font-mono text-[9px] text-accent/60 tracking-wider font-semibold">SYS.grobots.v2</span>
+        <span className="font-mono text-[9px] text-accent/60 tracking-wider font-semibold">
+          SYS.grobots.v2
+        </span>
         <span className="h-px w-4 bg-accent/40" />
       </div>
     </Reveal>
@@ -74,11 +76,7 @@ export function SectionHeading({
 }
 
 export function StatBlock({ children }: { children: ReactNode }) {
-  return (
-    <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-      {children}
-    </div>
-  );
+  return <div className="grid grid-cols-2 gap-4 md:grid-cols-4">{children}</div>;
 }
 
 export function Stat({ label, children }: { label: string; children: ReactNode }) {
@@ -86,10 +84,16 @@ export function Stat({ label, children }: { label: string; children: ReactNode }
     <div className="tech-card px-5 py-8 text-center transition-all duration-300 sm:px-6 sm:py-9">
       {/* Decorative tiny cyber corner markers */}
       <span className="absolute top-2 left-2 font-mono text-[8px] text-muted-foreground/30">+</span>
-      <span className="absolute top-2 right-2 font-mono text-[8px] text-muted-foreground/30">+</span>
-      <span className="absolute bottom-2 left-2 font-mono text-[8px] text-muted-foreground/30">+</span>
-      <span className="absolute bottom-2 right-2 font-mono text-[8px] text-muted-foreground/30">+</span>
-      
+      <span className="absolute top-2 right-2 font-mono text-[8px] text-muted-foreground/30">
+        +
+      </span>
+      <span className="absolute bottom-2 left-2 font-mono text-[8px] text-muted-foreground/30">
+        +
+      </span>
+      <span className="absolute bottom-2 right-2 font-mono text-[8px] text-muted-foreground/30">
+        +
+      </span>
+
       <p className="text-gradient font-display text-4xl font-extrabold tracking-tight sm:text-5xl leading-none">
         {children}
       </p>
@@ -99,4 +103,3 @@ export function Stat({ label, children }: { label: string; children: ReactNode }
     </div>
   );
 }
-

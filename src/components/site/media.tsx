@@ -49,7 +49,7 @@ export function SiteImage({
   return (
     <div
       className={cn(
-        "relative isolate w-full overflow-hidden rounded-2xl border border-border bg-secondary/40",
+        "image-container relative isolate w-full overflow-hidden rounded-2xl border border-border bg-secondary/40",
         className,
       )}
     >
