@@ -188,7 +188,7 @@ export const timeline: TimelineEntry[] = [
     year: "February 2026",
     competition: "GANTAVYA '26 — SRMCEM, Lucknow",
     achievement: "1st in Robowar (15 kg)",
-    image: "/achievements/timeline-08.jpg",
+    image: "/achievements/gantavya26.jpeg",
   },
   {
     year: "March 2026",
