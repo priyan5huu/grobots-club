@@ -50,15 +50,17 @@ export const milestones: Milestone[] = [
     year: "2022",
     description:
       "Recognized with the AKTU State Gold Medal for outstanding performance and technical excellence.",
-    image: "/achievements/gold-medal-2022.jpg",
+    image: "/achievements/aktu state 2022.png",
     imageLabel: "Medal ceremony 2022",
+    
+    
   },
   {
     title: "AKTU State Gold Medalist",
     year: "2024",
     description:
       "Awarded the AKTU State Gold Medal, continuing the club's tradition of excellence and innovation.",
-    image: "/achievements/gold-medal-2024.jpg",
+    image: "/achievements/gold-medal-2022.jpg",
     imageLabel: "Medal ceremony 2024",
   },
 ];
@@ -82,14 +84,7 @@ export const nationalAchievements: Achievement[] = [
     description: "Triple podium finish across robowar, drone and line-following robot events.",
     image: "/achievements/IIT bHU 2.jpeg",
   },
-  {
-    event: "Fiesta '26",
-    venue: "Integral University — Lucknow",
-    year: "February 2026",
-    position: "1st Robosoccer · 1st Runner-up Robosumo",
-    description: "Wins in robosoccer and a runner-up finish in robosumo.",
-    image: "/achievements/srmu.jpg",
-  },
+  
   {
     event: "GANTAVYA '26",
     venue: "SRMCEM — Lucknow",
@@ -112,7 +107,15 @@ export const nationalAchievements: Achievement[] = [
     year: "2026",
     position: "1st — Robowar (30 kg)",
     description: "Heavyweight 30 kg robowar champions.",
-    image: "/public/achievements/iit jodhpur 2026.jpeg",
+    image: "/achievements/iit jodhpur 2026.png",
+  },
+  {
+    event: "Botfiesta 25",
+    venue: "MUIT Lucknow",
+    year: "November 2025",
+    position: "1st position in drone · 1st position in LFR · 1st runner up roborace",
+    description: "Wins in drone, LFR and a runner-up finish in roborace.",
+    image: "/achievements/achievement-12.jpg",
   },
   {
     event: "Concetto '25",

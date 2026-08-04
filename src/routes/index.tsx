@@ -203,13 +203,13 @@ function Home() {
         <div className="mt-14">
           <StatBlock>
             <Stat label="National Competitions">
-              <Counter value={12} />
+              <Counter value={80} />+
             </Stat>
             <Stat label="Podium Finishes">
-              <Counter value={21} />
+              <Counter value={50} />+
             </Stat>
             <Stat label="First Place Titles">
-              <Counter value={11} />
+              <Counter value={40} />+
             </Stat>
             <Stat label="Core Team Members">
               <Counter value={coreTeamCount} />
