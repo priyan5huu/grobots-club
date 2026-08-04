@@ -52,8 +52,6 @@ export const milestones: Milestone[] = [
       "Recognized with the AKTU State Gold Medal for outstanding performance and technical excellence.",
     image: "/achievements/aktu state 2022.png",
     imageLabel: "Medal ceremony 2022",
-    
-    
   },
   {
     title: "AKTU State Gold Medalist",
@@ -84,7 +82,7 @@ export const nationalAchievements: Achievement[] = [
     description: "Triple podium finish across robowar, drone and line-following robot events.",
     image: "/achievements/IIT bHU 2.jpeg",
   },
-  
+
   {
     event: "GANTAVYA '26",
     venue: "SRMCEM — Lucknow",
