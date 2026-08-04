@@ -61,7 +61,7 @@ export const mentors: Member[] = [
     batch: "2026",
     photo: "/team/saarthak-pandey.jpg",
   },
-   {
+  {
     name: "Shashwat Singh Rathour",
     role: "Mentor",
     branch: "Computer Science & Engineering",
@@ -82,7 +82,7 @@ export const mentors: Member[] = [
     batch: "2026",
     photo: "/team/shashwat-maurya.jpg",
   },
-  
+
   {
     name: "Gyanendra Verma",
     role: "Mentor",
@@ -90,7 +90,7 @@ export const mentors: Member[] = [
     batch: "2026",
     photo: "/team/gyanendra-verma.jpg",
   },
- 
+
   {
     name: "Harsh Saxena",
     role: "Mentor",
