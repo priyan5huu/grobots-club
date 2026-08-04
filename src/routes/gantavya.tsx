@@ -14,7 +14,7 @@ import {
   Trophy,
 } from "lucide-react";
 
-const gantavyaHero = "/gantavya/gantavya-hero-ai.svg";
+const gantavyaHero = "public/gantavya/gantavya-hero.jpg";
 import lab1 from "@/assets/lab-1.jpg";
 // Event hero images are served from public/gantavya/ to allow easy updates
 import { FeatureCard } from "@/components/site/cards";

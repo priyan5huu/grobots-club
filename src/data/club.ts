@@ -55,6 +55,43 @@ export const mentors: Member[] = [
     photo: "/team/ankit-mentor.jpg",
   },
   {
+    name: "Saarthak Pandey",
+    role: "Mentor",
+    branch: "Computer Science & Engineering",
+    batch: "2026",
+    photo: "/team/saarthak-pandey.jpg",
+  },
+   {
+    name: "Shashwat Singh Rathour",
+    role: "Mentor",
+    branch: "Computer Science & Engineering",
+    batch: "2026",
+    photo: "/team/shashwat-rathour.jpg",
+  },
+  {
+    name: "Satyarth Singh",
+    role: "Mentor",
+    branch: "Computer Science & Engineering",
+    batch: "2026",
+    photo: "/team/satyarth-singh.jpg",
+  },
+  {
+    name: "Shashwat Maurya",
+    role: "Mentor",
+    branch: "Computer Science & Engineering",
+    batch: "2026",
+    photo: "/team/shashwat-maurya.jpg",
+  },
+  
+  {
+    name: "Gyanendra Verma",
+    role: "Mentor",
+    branch: "Computer Science & Engineering",
+    batch: "2026",
+    photo: "/team/gyanendra-verma.jpg",
+  },
+ 
+  {
     name: "Harsh Saxena",
     role: "Mentor",
     branch: "Data Science",
@@ -67,41 +104,6 @@ export const mentors: Member[] = [
     branch: "Computer Science & Engineering",
     batch: "2026",
     photo: "/team/prakriti-rai.jpg",
-  },
-  {
-    name: "Shashwat Maurya",
-    role: "Mentor",
-    branch: "Computer Science & Engineering",
-    batch: "2026",
-    photo: "/team/shashwat-maurya.jpg",
-  },
-  {
-    name: "Satyarth Singh",
-    role: "Mentor",
-    branch: "Computer Science & Engineering",
-    batch: "2026",
-    photo: "/team/satyarth-singh.jpg",
-  },
-  {
-    name: "Gyanendra Verma",
-    role: "Mentor",
-    branch: "Computer Science & Engineering",
-    batch: "2026",
-    photo: "/team/gyanendra-verma.jpg",
-  },
-  {
-    name: "Shashwat Singh Rathour",
-    role: "Mentor",
-    branch: "Computer Science & Engineering",
-    batch: "2026",
-    photo: "/team/shashwat-rathour.jpg",
-  },
-  {
-    name: "Saarthak Pandey",
-    role: "Mentor",
-    branch: "Computer Science & Engineering",
-    batch: "2026",
-    photo: "/team/saarthak-pandey.jpg",
   },
 ];
 
@@ -167,6 +169,13 @@ export const chairpersons: Member[] = [
     branch: "Electronics & Communication Engineering",
     batch: "2027",
     photo: "/team/vaneesha-sinha.jpg",
+  },
+  {
+    name: "Aarushi Khare",
+    role: "Chairperson",
+    branch: "Data Science",
+    batch: "2027",
+    photo: "/team/aarushi.jpg",
   },
 ];
 

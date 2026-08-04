@@ -140,7 +140,7 @@ function Home() {
                 href={`mailto:${club.email}?subject=I%20want%20to%20join%20the%20Grobots`}
                 className="inline-flex w-full items-center justify-center rounded-full border border-input bg-secondary/20 backdrop-blur-xs px-7 py-3.5 text-sm font-semibold tracking-wide text-foreground transition-all duration-300 hover:border-accent hover:text-accent hover:bg-secondary/40 sm:w-auto transform hover:-translate-y-0.5"
               >
-                Join Our Lab
+                Join Our Club
               </a>
             </div>
           </Reveal>
@@ -203,13 +203,13 @@ function Home() {
         <div className="mt-14">
           <StatBlock>
             <Stat label="National Competitions">
-              <Counter value={12} />
+              <Counter value={80} />+
             </Stat>
             <Stat label="Podium Finishes">
-              <Counter value={21} />
+              <Counter value={50} />+
             </Stat>
             <Stat label="First Place Titles">
-              <Counter value={11} />
+              <Counter value={40} />+
             </Stat>
             <Stat label="Core Team Members">
               <Counter value={coreTeamCount} />
@@ -341,7 +341,7 @@ function Home() {
               rel="noreferrer noopener"
               className={btnPrimary}
             >
-              Join Our Lab <ArrowRight className="h-4 w-4" />
+              Join Our Club <ArrowRight className="h-4 w-4" />
             </a>
             <Link to="/gantavya" className={btnSecondary}>
               Explore GANTAVYA

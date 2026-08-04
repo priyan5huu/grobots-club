@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 import heroBg from "@/assets/hero-bg.jpg";
-import lab1 from "@/assets/lab-1.jpg";
+const lab1 = "/about/about us.png";
 
 import gantavyaHero from "@/assets/gantavya-hero.jpg";
 import { FeatureCard } from "@/components/site/cards";
